@@ -1,8 +1,8 @@
 # ASSET MANIFEST (plain text, read by bots)
 
-Updated: Dec 6, 2026. Status: LIVE, release v1.0.0. Every file below is CC0 (public domain); no credit is required.
+Updated: Dec 6, 2026. Status: LIVE, release 1 (pinned commit 8318b2c9800896358f7b524cc96f1e72673fade8). Every file below is CC0 (public domain); no credit is required.
 
-Address of any file: https://cdn.jsdelivr.net/gh/Quetzal1453/tstc-amt-3d-assets@v1.0.0/ followed by its Path. Always use the @v1.0.0 tag, never a branch.
+Address of any file: https://cdn.jsdelivr.net/gh/Quetzal1453/tstc-amt-3d-assets@8318b2c9800896358f7b524cc96f1e72673fade8/ followed by its Path. Always use this pinned commit, never a branch.
 
 Not hosted yet: HDRI lighting files and 1K materials (too large to move from Drive this time). For HDRIs, use the held list in TJS-03.
 
