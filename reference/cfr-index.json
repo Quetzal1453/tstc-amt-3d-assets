@@ -1,0 +1,4603 @@
+[
+ {
+  "part": 1,
+  "kind": "part",
+  "id": "Part 1",
+  "title": "Definitions And Abbreviations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 1,
+  "kind": "section",
+  "id": "\u00a7 1.1",
+  "title": "General definitions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 1,
+  "kind": "section",
+  "id": "\u00a7 1.2",
+  "title": "Abbreviations and symbols.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 1,
+  "kind": "section",
+  "id": "\u00a7 1.3",
+  "title": "Rules of construction.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "part",
+  "id": "Part 43",
+  "title": "Maintenance, Preventive Maintenance, Rebuilding, And Alteration",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.1",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.2",
+  "title": "Records of overhaul and rebuilding.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.3",
+  "title": "Persons authorized to perform maintenance, preventive maintenance, rebuilding, and alterations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.5",
+  "title": "Approval for return to service after maintenance, preventive maintenance, rebuilding, or alteration.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.7",
+  "title": "Persons authorized to approve aircraft, airframes, aircraft engines, propellers, appliances, or component parts for return to service after maintenance, preventive maintenance, rebuilding, or alteration.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.9",
+  "title": "Content, form, and disposition of maintenance, preventive maintenance, rebuilding, and alteration records (except inspections performed in accordance with part 91, part 125, \u00a7 135.411(a)(1), and \u00a7 135.419 of this chapter).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.10",
+  "title": "Disposition of life-limited aircraft parts.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.11",
+  "title": "Content, form, and disposition of records for inspections conducted under parts 91 and 125 and \u00a7\u00a7 135.411(a)(1) and 135.419 of this chapter.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.12",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.13",
+  "title": "Performance rules (general).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.15",
+  "title": "Additional performance rules for inspections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.16",
+  "title": "Airworthiness limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "section",
+  "id": "\u00a7 43.17",
+  "title": "Maintenance, preventive maintenance, and alterations performed on U.S. aeronautical products by certain Canadian persons.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix A to Part 43",
+  "title": "Major Alterations, Major Repairs, and Preventive Maintenance",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix B to Part 43",
+  "title": "Recording of Major Repairs and Major Alterations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix C to Part 43",
+  "title": "[Reserved]",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix D to Part 43",
+  "title": "Scope and Detail of Items (as Applicable to the Particular Aircraft) To Be Included in Annual and 100-Hour Inspections",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix E to Part 43",
+  "title": "Altimeter System Test and Inspection",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 43,
+  "kind": "appendix",
+  "id": "Appendix F to Part 43",
+  "title": "ATC Transponder Tests and Inspections",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "part",
+  "id": "Part 65",
+  "title": "Certification: Airmen Other Than Flight Crewmembers",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart A",
+  "title": "General",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.1",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.3",
+  "title": "Certification of foreign airmen other than flight crewmembers.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.11",
+  "title": "Application and issue.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.12",
+  "title": "Offenses involving alcohol or drugs.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.13",
+  "title": "Temporary certificate.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.14",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.15",
+  "title": "Duration of certificates.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.16",
+  "title": "Change of name: Replacement of lost or destroyed certificate.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.17",
+  "title": "Tests: General procedure.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.18",
+  "title": "Written tests: Cheating or other unauthorized conduct.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.19",
+  "title": "Retesting after failure.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.20",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.21",
+  "title": "Change of address.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.23",
+  "title": "Incorporation by reference.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart B",
+  "title": "Air Traffic Control Tower Operators",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.31",
+  "title": "Required credentials, certificates, and ratings or qualifications.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.33",
+  "title": "Eligibility requirements: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.35",
+  "title": "Knowledge requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.37",
+  "title": "Skill requirements: Operating positions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.39",
+  "title": "Practical experience requirements: Facility rating.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.41",
+  "title": "Skill requirements: Facility ratings.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.43",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.45",
+  "title": "Performance of duties.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.47",
+  "title": "Maximum hours.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.49",
+  "title": "General operating rules.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.50",
+  "title": "Currency requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart C",
+  "title": "Aircraft Dispatchers",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.51",
+  "title": "Certificate required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.53",
+  "title": "Eligibility requirements: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.55",
+  "title": "Knowledge requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.57",
+  "title": "Experience or training requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.59",
+  "title": "Skill requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.61",
+  "title": "Aircraft dispatcher certification courses: Content and minimum hours.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.63",
+  "title": "Aircraft dispatcher certification courses: Application, duration, and other general requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.65",
+  "title": "Aircraft dispatcher certification courses: Training facilities.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.67",
+  "title": "Aircraft dispatcher certification courses: Personnel.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.70",
+  "title": "Aircraft dispatcher certification courses: Records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart D",
+  "title": "Mechanics",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.71",
+  "title": "Eligibility requirements: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.73",
+  "title": "Ratings.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.75",
+  "title": "Knowledge requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.77",
+  "title": "Experience requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.79",
+  "title": "Skill requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.80",
+  "title": "Certificated aviation maintenance technician school students.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.81",
+  "title": "General privileges and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.83",
+  "title": "Recent experience requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.85",
+  "title": "Airframe rating; additional privileges.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.87",
+  "title": "Powerplant rating; additional privileges.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.89",
+  "title": "Display of certificate.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.91",
+  "title": "Inspection authorization.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.92",
+  "title": "Inspection authorization: Duration.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.93",
+  "title": "Inspection authorization: Renewal.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.95",
+  "title": "Inspection authorization: Privileges and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart E",
+  "title": "Repairmen",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.101",
+  "title": "Eligibility requirements: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.103",
+  "title": "Repairman certificate: Privileges and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.104",
+  "title": "Repairman certificate\u2014experimental aircraft builder\u2014Eligibility, privileges and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.105",
+  "title": "Display of certificate.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.107",
+  "title": "Repairman certificate (light-sport): Eligibility and training courses.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.109",
+  "title": "Repairman certificate (light-sport): Privileges and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "subpart",
+  "id": "Subpart F",
+  "title": "Parachute Riggers",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.111",
+  "title": "Certificate required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.113",
+  "title": "Eligibility requirements: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.115",
+  "title": "Senior parachute rigger certificate: Experience, knowledge, and skill requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.117",
+  "title": "Military riggers or former military riggers: Special certification rule.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.119",
+  "title": "Master parachute rigger certificate: Experience, knowledge, and skill requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.121",
+  "title": "Type ratings.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.123",
+  "title": "Additional type ratings: Requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.125",
+  "title": "Certificates: Privileges.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.127",
+  "title": "Facilities and equipment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.129",
+  "title": "Performance standards.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.131",
+  "title": "Records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "section",
+  "id": "\u00a7 65.133",
+  "title": "Seal.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 65,
+  "kind": "appendix",
+  "id": "Appendix A to Part 65",
+  "title": "Aircraft Dispatcher Courses",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "part",
+  "id": "Part 91",
+  "title": "General Operating And Flight Rules",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart A",
+  "title": "General",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.3",
+  "title": "Responsibility and authority of the pilot in command.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.5",
+  "title": "Pilot in command of aircraft requiring more than one required pilot.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.7",
+  "title": "Civil aircraft airworthiness.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.9",
+  "title": "Civil aircraft flight manual, marking, and placard requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.11",
+  "title": "Prohibition on interference with crewmembers.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.13",
+  "title": "Careless or reckless operation.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.15",
+  "title": "Dropping objects.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.17",
+  "title": "Alcohol or drugs.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.19",
+  "title": "Carriage of narcotic drugs, marihuana, and depressant or stimulant drugs or substances.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.21",
+  "title": "Portable electronic devices.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.23",
+  "title": "Truth-in-leasing clause requirement in leases and conditional sales contracts.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.25",
+  "title": "Aviation Safety Reporting Program: Prohibition against use of reports for enforcement purposes.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart B",
+  "title": "Flight Rules",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.101",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.103",
+  "title": "Preflight action.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.105",
+  "title": "Flight crewmembers at stations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.107",
+  "title": "Use of safety belts, shoulder harnesses, and child restraint systems.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.108",
+  "title": "Use of supplemental restraint systems.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.109",
+  "title": "Flight instruction; Simulated instrument flight and certain flight tests.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.111",
+  "title": "Operating near other aircraft.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.113",
+  "title": "Right-of-way rules: Except water operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.115",
+  "title": "Right-of-way rules: Water operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.117",
+  "title": "Aircraft speed.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.119",
+  "title": "Minimum safe altitudes: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.121",
+  "title": "Altimeter settings.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.123",
+  "title": "Compliance with ATC clearances and instructions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.125",
+  "title": "ATC light signals.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.126",
+  "title": "Operating on or in the vicinity of an airport in Class G airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.127",
+  "title": "Operating on or in the vicinity of an airport in Class E airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.129",
+  "title": "Operations in Class D airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.130",
+  "title": "Operations in Class C airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.131",
+  "title": "Operations in Class B airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.133",
+  "title": "Restricted and prohibited areas.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.135",
+  "title": "Operations in Class A airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.137",
+  "title": "Temporary flight restrictions in the vicinity of disaster/hazard areas.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.138",
+  "title": "Temporary flight restrictions in national disaster areas in the State of Hawaii.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.139",
+  "title": "Emergency air traffic rules.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.141",
+  "title": "Flight restrictions in the proximity of the Presidential and other parties.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.143",
+  "title": "Flight limitation in the proximity of space flight operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.144",
+  "title": "Temporary restriction on flight operations during abnormally high barometric pressure conditions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.145",
+  "title": "Management of aircraft operations in the vicinity of aerial demonstrations and major sporting events.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.146",
+  "title": "Passenger-carrying flights for the benefit of a charitable, nonprofit, or community event.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.147",
+  "title": "Passenger-carrying flights for compensation or hire.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.151",
+  "title": "Fuel requirements for flight in VFR conditions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.153",
+  "title": "VFR flight plan: Information required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.155",
+  "title": "Basic VFR weather minimums.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.157",
+  "title": "Special VFR weather minimums.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.159",
+  "title": "VFR cruising altitude or flight level.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.161",
+  "title": "Special awareness training required for pilots flying under visual flight rules within a 60-nautical mile radius of the Washington, DC VOR/DME.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.167",
+  "title": "Fuel requirements for flight in IFR conditions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.169",
+  "title": "IFR flight plan: Information required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.171",
+  "title": "VOR equipment check for IFR operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.173",
+  "title": "ATC clearance and flight plan required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.175",
+  "title": "Takeoff and landing under IFR.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.176",
+  "title": "Straight-in landing operations below DA/DH or MDA using an enhanced flight vision system (EFVS) under IFR.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.177",
+  "title": "Minimum altitudes for IFR operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.179",
+  "title": "IFR cruising altitude or flight level.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.180",
+  "title": "Operations within airspace designated as Reduced Vertical Separation Minimum airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.181",
+  "title": "Course to be flown.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.183",
+  "title": "IFR communications.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.185",
+  "title": "IFR operations: Two-way radio communications failure.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.187",
+  "title": "Operation under IFR in controlled airspace: Malfunction reports.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.189",
+  "title": "Category II and III operations: General operating rules.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.191",
+  "title": "Category II and Category III manual.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.193",
+  "title": "Certificate of authorization for certain Category II operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart C",
+  "title": "Equipment, Instrument, and Certificate Requirements",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.201",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.203",
+  "title": "Civil aircraft: Certifications required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.205",
+  "title": "Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.207",
+  "title": "Emergency locator transmitters.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.209",
+  "title": "Aircraft lights.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.211",
+  "title": "Supplemental oxygen.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.213",
+  "title": "Inoperative instruments and equipment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.215",
+  "title": "ATC transponder and altitude reporting equipment and use.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.217",
+  "title": "Data correspondence between automatically reported pressure altitude data and the pilot's altitude reference.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.219",
+  "title": "Altitude alerting system or device: Turbojet-powered civil airplanes.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.220",
+  "title": "Radio Altimeter Systems.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.221",
+  "title": "Traffic alert and collision avoidance system equipment and use.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.223",
+  "title": "Terrain awareness and warning system.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.225",
+  "title": "Automatic Dependent Surveillance-Broadcast (ADS-B) Out equipment and use.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.227",
+  "title": "Automatic Dependent Surveillance-Broadcast (ADS-B) Out equipment performance requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart D",
+  "title": "Special Flight Operations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.301",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.303",
+  "title": "Aerobatic flight.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.305",
+  "title": "Flight test areas.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.307",
+  "title": "Parachutes and parachuting.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.309",
+  "title": "Towing: Gliders and unpowered ultralight vehicles.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.311",
+  "title": "Towing: Other than under \u00a7 91.309.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.313",
+  "title": "Restricted category civil aircraft: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.315",
+  "title": "Limited category civil aircraft: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.317",
+  "title": "Provisionally certificated civil aircraft: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.319",
+  "title": "Aircraft having experimental certificates: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.321",
+  "title": "Carriage of candidates in elections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.323",
+  "title": "Increased maximum certificated weights for certain airplanes operated in Alaska.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.325",
+  "title": "Primary category aircraft: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.326",
+  "title": "Exception to operating certain aircraft for the purposes of flight training, flightcrew member checking, or flightcrew member testing.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.327",
+  "title": "Aircraft issued a special airworthiness certificate in the light-sport category: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.331",
+  "title": "Space support vehicle flights: Operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart E",
+  "title": "Maintenance, Preventive Maintenance, and Alterations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.401",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.403",
+  "title": "General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.405",
+  "title": "Maintenance required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.407",
+  "title": "Operation after maintenance, preventive maintenance, rebuilding, or alteration.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.409",
+  "title": "Inspections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.410",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.411",
+  "title": "Altimeter system and altitude reporting equipment tests and inspections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.413",
+  "title": "ATC transponder tests and inspections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.415",
+  "title": "Changes to aircraft inspection programs.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.417",
+  "title": "Maintenance records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.419",
+  "title": "Transfer of maintenance records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.421",
+  "title": "Rebuilt engine maintenance records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart F",
+  "title": "Large and Turbine-Powered Multiengine Airplanes and Fractional Ownership Program Aircraft",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.501",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.503",
+  "title": "Flying equipment and operating information.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.505",
+  "title": "Familiarity with operating limitations and emergency equipment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.507",
+  "title": "Equipment requirements: Over-the-top or night VFR operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.509",
+  "title": "Survival equipment for overwater operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.511",
+  "title": "Communication and navigation equipment for overwater operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.513",
+  "title": "Emergency equipment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.515",
+  "title": "Flight altitude rules.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.517",
+  "title": "Passenger information.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.519",
+  "title": "Passenger briefing.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.521",
+  "title": "Shoulder harness.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.523",
+  "title": "Carry-on baggage.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.525",
+  "title": "Carriage of cargo.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.527",
+  "title": "Operating in icing conditions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.529",
+  "title": "Flight engineer requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.531",
+  "title": "Second in command requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.533",
+  "title": "Flight attendant requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.535",
+  "title": "Stowage of food, beverage, and passenger service equipment during aircraft movement on the surface, takeoff, and landing.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart G",
+  "title": "Additional Equipment and Operating Requirements for Large and Transport Category Aircraft",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.601",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.603",
+  "title": "Aural speed warning device.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.605",
+  "title": "Transport category civil airplane weight limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.607",
+  "title": "Emergency exits for airplanes carrying passengers for hire.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.609",
+  "title": "Flight data recorders and cockpit voice recorders.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.611",
+  "title": "Authorization for ferry flight with one engine inoperative.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.613",
+  "title": "Materials for compartment interiors.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart H",
+  "title": "Foreign Aircraft Operations and Operations of U.S.-Registered Civil Aircraft Outside of the United States; and Rules Governing Persons on Board Such Aircraft",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.701",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.702",
+  "title": "Persons on board.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.703",
+  "title": "Operations of civil aircraft of U.S. registry outside of the United States.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.705",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.706",
+  "title": "Operations within airspace designed as Reduced Vertical Separation Minimum Airspace.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.707",
+  "title": "Flights between Mexico or Canada and the United States.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.709",
+  "title": "Operations to Cuba.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.711",
+  "title": "Special rules for foreign civil aircraft.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.713",
+  "title": "Operation of civil aircraft of Cuban registry.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.715",
+  "title": "Special flight authorizations for foreign civil aircraft.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart I",
+  "title": "Operating Noise Limits",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.801",
+  "title": "Applicability: Relation to part 36.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.803",
+  "title": "Part 125 operators: Designation of applicable regulations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.805",
+  "title": "Final compliance: Subsonic airplanes.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.815",
+  "title": "Agricultural and fire fighting airplanes: Noise operating limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.817",
+  "title": "Civil aircraft sonic boom.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.818",
+  "title": "Special flight authorization to exceed Mach 1.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.819",
+  "title": "Civil supersonic airplanes that do not comply with part 36.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.821",
+  "title": "Civil supersonic airplanes: Noise limits.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.851",
+  "title": "Definitions.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.853",
+  "title": "Final compliance: Civil subsonic airplanes.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.855",
+  "title": "Entry and nonaddition rule.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.857",
+  "title": "Stage 2 operations outside of the 48 contiguous United States.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.858",
+  "title": "Special flight authorizations for non-revenue Stage 2 operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.859",
+  "title": "Modification to meet Stage 3, Stage 4, or Stage 5 noise levels.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.861",
+  "title": "Base level.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.863",
+  "title": "Transfers of Stage 2 airplanes with base level.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.865",
+  "title": "Phased compliance for operators with base level.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.867",
+  "title": "Phased compliance for new entrants.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.869",
+  "title": "Carry-forward compliance.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.871",
+  "title": "Waivers from interim compliance requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.873",
+  "title": "Waivers from final compliance.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.875",
+  "title": "Annual progress reports.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.877",
+  "title": "Annual reporting of Hawaiian operations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.881",
+  "title": "Final compliance: Civil subsonic jet airplanes weighing 75,000 pounds or less.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.883",
+  "title": "Special flight authorizations for jet airplanes weighing 75,000 pounds or less.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart J",
+  "title": "Waivers",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.901",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.903",
+  "title": "Policy and procedures.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.905",
+  "title": "List of rules subject to waivers.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart K",
+  "title": "Fractional Ownership Operations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1001",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1002",
+  "title": "Compliance date.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1003",
+  "title": "Management contract between owner and program manager.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1005",
+  "title": "Prohibitions and limitations.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1007",
+  "title": "Flights conducted under part 121 or part 135 of this chapter.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1009",
+  "title": "Clarification of operational control.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1011",
+  "title": "Operational control responsibilities and delegation.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1013",
+  "title": "Operational control briefing and acknowledgment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1014",
+  "title": "Issuing or denying management specifications.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1015",
+  "title": "Management specifications.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1017",
+  "title": "Amending program manager's management specifications.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1019",
+  "title": "Conducting tests and inspections.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1021",
+  "title": "Internal safety reporting and incident/accident response.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1023",
+  "title": "Program operating manual requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1025",
+  "title": "Program operating manual contents.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1027",
+  "title": "Recordkeeping.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1029",
+  "title": "Flight scheduling and locating requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1031",
+  "title": "Pilot in command or second in command: Designation required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1033",
+  "title": "Operating information required.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1035",
+  "title": "Passenger awareness.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1037",
+  "title": "Large transport category airplanes: Turbine engine powered; Limitations; Destination and alternate airports.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1039",
+  "title": "IFR takeoff, approach and landing minimums.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1041",
+  "title": "Aircraft proving and validation tests.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1043",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1045",
+  "title": "Additional equipment requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1047",
+  "title": "Drug and alcohol misuse education program.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1049",
+  "title": "Personnel.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1050",
+  "title": "Employment of former FAA employees.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1053",
+  "title": "Crewmember experience.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1055",
+  "title": "Pilot operating limitations and pairing requirement.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1057",
+  "title": "Flight, duty and rest time requirements: All crewmembers.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1059",
+  "title": "Flight time limitations and rest requirements: One or two pilot crews.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1061",
+  "title": "Augmented flight crews.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1062",
+  "title": "Duty periods and rest requirements: Flight attendants.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1063",
+  "title": "Testing and training: Applicability and terms used.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1065",
+  "title": "Initial and recurrent pilot testing requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1067",
+  "title": "Initial and recurrent flight attendant crewmember testing requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1069",
+  "title": "Flight crew: Instrument proficiency check requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1071",
+  "title": "Crewmember: Tests and checks, grace provisions, training to accepted standards.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1073",
+  "title": "Training program: General.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1075",
+  "title": "Training program: Special rules.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1077",
+  "title": "Training program and revision: Initial and final approval.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1079",
+  "title": "Training program: Curriculum.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1081",
+  "title": "Crewmember training requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1083",
+  "title": "Crewmember emergency training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1085",
+  "title": "Hazardous materials recognition training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1087",
+  "title": "Approval of aircraft simulators and other training devices.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1089",
+  "title": "Qualifications: Check pilots (aircraft) and check pilots (simulator).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1091",
+  "title": "Qualifications: Flight instructors (aircraft) and flight instructors (simulator).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1093",
+  "title": "Initial and transition training and checking: Check pilots (aircraft), check pilots (simulator).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1095",
+  "title": "Initial and transition training and checking: Flight instructors (aircraft), flight instructors (simulator).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1097",
+  "title": "Pilot and flight attendant crewmember training programs.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1099",
+  "title": "Crewmember initial and recurrent training requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1101",
+  "title": "Pilots: Initial, transition, and upgrade ground training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1103",
+  "title": "Pilots: Initial, transition, upgrade, requalification, and differences flight training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1105",
+  "title": "Flight attendants: Initial and transition ground training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1107",
+  "title": "Recurrent training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1109",
+  "title": "Aircraft maintenance: Inspection program.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1111",
+  "title": "Maintenance training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1113",
+  "title": "Maintenance recordkeeping.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1115",
+  "title": "Inoperable instruments and equipment.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1411",
+  "title": "Continuous airworthiness maintenance program use by fractional ownership program manager.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1413",
+  "title": "CAMP: Responsibility for airworthiness.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1415",
+  "title": "CAMP: Mechanical reliability reports.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1417",
+  "title": "CAMP: Mechanical interruption summary report.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1423",
+  "title": "CAMP: Maintenance organization.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1425",
+  "title": "CAMP: Maintenance, preventive maintenance, and alteration programs.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1427",
+  "title": "CAMP: Manual requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1429",
+  "title": "CAMP: Required inspection personnel.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1431",
+  "title": "CAMP: Continuing analysis and surveillance.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1433",
+  "title": "CAMP: Maintenance and preventive maintenance training program.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1435",
+  "title": "CAMP: Certificate requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1437",
+  "title": "CAMP: Authority to perform and approve maintenance.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1439",
+  "title": "CAMP: Maintenance recording requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1441",
+  "title": "CAMP: Transfer of maintenance records.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1443",
+  "title": "CAMP: Airworthiness release or aircraft maintenance log entry.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart L",
+  "title": "Continued Airworthiness and Safety Improvements",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1501",
+  "title": "Purpose and definition.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1503",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1505",
+  "title": "Repairs assessment for pressurized fuselages.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1507",
+  "title": "Fuel tank system inspection program.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart M",
+  "title": "Special Federal Aviation Regulations",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1603",
+  "title": "Special Federal Aviation Regulation No. 112\u2014Prohibition Against Certain Flights in the Territory and Airspace of Libya.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1605",
+  "title": "Special Federal Aviation Regulation No. 77\u2014Prohibition Against Certain Flights in the Baghdad Flight Information Region (FIR) (ORBB).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1607",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1609",
+  "title": "Special Federal Aviation Regulation No. 114\u2014Prohibition Against Certain Flights in the Damascus Flight Information Region (FIR) (OSTT).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1611",
+  "title": "Special Federal Aviation Regulation No. 115\u2014Prohibition Against Certain Flights in Specified Areas of the Sanaa Flight Information Region (FIR) (OYSC).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1613",
+  "title": "Special Federal Aviation Regulation No. 107\u2014Prohibition Against Certain Flights in the Territory and Airspace of Somalia.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1615",
+  "title": "Special Federal Aviation Regulation No. 79\u2014Prohibition Against Certain Flights in the Pyongyang Flight Information Region (FIR) (ZKKP).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1617",
+  "title": "Special Federal Aviation Regulation No. 117\u2014Prohibition Against Certain Flights in the Tehran Flight Information Region (FIR) (OIIX).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1619",
+  "title": "Special Federal Aviation Regulation No. 119\u2014Prohibition Against Certain Flights in the Kabul Flight Information Region (FIR) (OAKX).",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "subpart",
+  "id": "Subpart N",
+  "title": "Mitsubishi MU-2B Series Special Training, Experience, and Operating Requirements",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1701",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1703",
+  "title": "Compliance and eligibility.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1705",
+  "title": "Required pilot training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1707",
+  "title": "Training program hours.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1709",
+  "title": "Training program approval.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1711",
+  "title": "Aeronautical experience.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1713",
+  "title": "Instruction, checking, and evaluation.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1715",
+  "title": "Currency requirements and flight review.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1717",
+  "title": "Operating requirements.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1719",
+  "title": "Credit for prior training.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "section",
+  "id": "\u00a7 91.1721",
+  "title": "Incorporation by reference.",
+  "reserved": false,
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "appendix",
+  "id": "Appendix A to Part 91",
+  "title": "Category II Operations: Manual, Instruments, Equipment, and Maintenance",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "appendix",
+  "id": "Appendix D to Part 91",
+  "title": "Airports/Locations: Special Operating Restrictions",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "appendix",
+  "id": "Appendix E to Part 91",
+  "title": "Airplane Flight Recorder Specifications",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "appendix",
+  "id": "Appendix F to Part 91",
+  "title": "Helicopter Flight Recorder Specifications",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 91,
+  "kind": "appendix",
+  "id": "Appendix G to Part 91",
+  "title": "Operations in Reduced Vertical Separation Minimum (RVSM) Airspace",
+  "asof": "2026-12-01"
+ },
+ {
+  "part": 21,
+  "kind": "part",
+  "id": "Part 21",
+  "title": "Certification Procedures For Products And Articles",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart A",
+  "title": "General",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.1",
+  "title": "Applicability and definitions.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.2",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.3",
+  "title": "Reporting of failures, malfunctions, and defects.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.4",
+  "title": "ETOPS reporting requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.5",
+  "title": "Airplane or Rotorcraft Flight Manual.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.6",
+  "title": "Manufacture of new aircraft, aircraft engines, and propellers.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.7",
+  "title": "Continued airworthiness and safety improvements for transport category airplanes.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.8",
+  "title": "Approval of articles.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.9",
+  "title": "Replacement and modification articles.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart B",
+  "title": "Type Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.11",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.13",
+  "title": "Eligibility.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.15",
+  "title": "Application for type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.16",
+  "title": "Special conditions.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.17",
+  "title": "Designation of applicable regulations.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.19",
+  "title": "Changes requiring a new type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.20",
+  "title": "Compliance with applicable requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.21",
+  "title": "Issue of type certificate: normal, utility, acrobatic, commuter, and transport category aircraft; manned free balloons; special classes of aircraft; aircraft engines; propellers.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.23",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.24",
+  "title": "Issuance of type certificate: primary category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.25",
+  "title": "Issue of type certificate: restricted category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.27",
+  "title": "Issue of type certificate: surplus aircraft of the Armed Forces.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.29",
+  "title": "Issue of type certificate: import products.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.31",
+  "title": "Type design.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.33",
+  "title": "Inspection and tests.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.35",
+  "title": "Flight tests.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.37",
+  "title": "Flight test pilot.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.39",
+  "title": "Flight test instrument calibration and correction report.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.41",
+  "title": "Type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.43",
+  "title": "Location of manufacturing facilities.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.45",
+  "title": "Privileges.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.47",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.49",
+  "title": "Availability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.50",
+  "title": "Instructions for continued airworthiness and manufacturer's maintenance manuals having airworthiness limitations sections.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.51",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.53",
+  "title": "Statement of conformity.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.55",
+  "title": "Responsibilities of type certificate holders who license the type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart C",
+  "title": "Provisional Type Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.71",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.73",
+  "title": "Eligibility.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.75",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.77",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.79",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.81",
+  "title": "Requirements for issue and amendment of Class I provisional type certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.83",
+  "title": "Requirements for issue and amendment of Class II provisional type certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.85",
+  "title": "Provisional amendments to type certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart D",
+  "title": "Changes to Type Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.91",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.93",
+  "title": "Classification of changes in type design.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.95",
+  "title": "Approval of minor changes in type design.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.97",
+  "title": "Approval of major changes in type design.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.99",
+  "title": "Required design changes.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.101",
+  "title": "Designation of applicable regulations.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart E",
+  "title": "Supplemental Type Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.111",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.113",
+  "title": "Requirement for supplemental type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.115",
+  "title": "Applicable requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.117",
+  "title": "Issue of supplemental type certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.119",
+  "title": "Privileges.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.120",
+  "title": "Responsibility of supplemental type certificate holders to provide written permission for alterations.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart F",
+  "title": "Production Under Type Certificate",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.121",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.122",
+  "title": "Location of or change to manufacturing facilities.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.123",
+  "title": "Production under type certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.125",
+  "title": "[Reserved]",
+  "reserved": true,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.127",
+  "title": "Tests: aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.128",
+  "title": "Tests: aircraft engines.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.129",
+  "title": "Tests: propellers.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.130",
+  "title": "Statement of conformity.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart G",
+  "title": "Production Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.131",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.132",
+  "title": "Eligibility.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.133",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.135",
+  "title": "Organization.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.137",
+  "title": "Quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.138",
+  "title": "Quality manual.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.139",
+  "title": "Location of or change to manufacturing facilities.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.140",
+  "title": "Inspections and tests.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.141",
+  "title": "Issuance.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.142",
+  "title": "Production limitation record.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.143",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.144",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.145",
+  "title": "Privileges.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.146",
+  "title": "Responsibility of holder.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.147",
+  "title": "Amendment of production certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.150",
+  "title": "Changes in quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart H",
+  "title": "Airworthiness Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.171",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.173",
+  "title": "Eligibility.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.175",
+  "title": "Airworthiness certificates: classification.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.177",
+  "title": "Amendment or modification.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.179",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.181",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.182",
+  "title": "Aircraft identification.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.183",
+  "title": "Issue of standard airworthiness certificates for normal, utility, acrobatic, commuter, and transport category aircraft; manned free balloons; and special classes of aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.184",
+  "title": "Issue of special airworthiness certificates for primary category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.185",
+  "title": "Issue of airworthiness certificates for restricted category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.187",
+  "title": "Issue of multiple airworthiness certifications for restricted category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.189",
+  "title": "Issue of airworthiness certificate for limited category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.190",
+  "title": "Issue of a special airworthiness certificate for a light-sport category aircraft.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.191",
+  "title": "Issue of experimental airworthiness certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.193",
+  "title": "Application for special airworthiness certificates issued for experimental purposes.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.195",
+  "title": "Experimental airworthiness certificates: Aircraft to be used for market surveys, sales demonstrations, and customer crew training.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.197",
+  "title": "Special flight permits.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.199",
+  "title": "Issue of special flight permits.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart I",
+  "title": "Provisional Airworthiness Certificates",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.211",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.213",
+  "title": "Eligibility.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.215",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.217",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.219",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.221",
+  "title": "Class I provisional airworthiness certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.223",
+  "title": "Class II provisional airworthiness certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.225",
+  "title": "Provisional airworthiness certificates corresponding with provisional amendments to type certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart K",
+  "title": "Parts Manufacturer Approvals",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.301",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.303",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.305",
+  "title": "Organization.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.307",
+  "title": "Quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.308",
+  "title": "Quality manual.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.309",
+  "title": "Location of or change to manufacturing facilities.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.310",
+  "title": "Inspections and tests.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.311",
+  "title": "Issuance.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.313",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.314",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.316",
+  "title": "Responsibility of holder.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.319",
+  "title": "Design changes.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.320",
+  "title": "Changes in quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart L",
+  "title": "Export Airworthiness Approvals",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.321",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.325",
+  "title": "Export airworthiness approvals.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.327",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.329",
+  "title": "Issuance of export certificates of airworthiness.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.331",
+  "title": "Issuance of export airworthiness approvals for aircraft engines, propellers, and articles.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.335",
+  "title": "Responsibilities of exporters.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart N",
+  "title": "Acceptance of Aircraft Engines, Propellers, and Articles for Import",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.500",
+  "title": "Acceptance of aircraft engines and propellers.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.502",
+  "title": "Acceptance of articles.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart O",
+  "title": "Technical Standard Order Approvals",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.601",
+  "title": "Applicability and definitions.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.603",
+  "title": "Application.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.605",
+  "title": "Organization.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.607",
+  "title": "Quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.608",
+  "title": "Quality manual.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.609",
+  "title": "Location of or change to manufacturing facilities.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.610",
+  "title": "Inspections and tests.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.611",
+  "title": "Issuance.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.613",
+  "title": "Duration.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.614",
+  "title": "Transferability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.616",
+  "title": "Responsibility of holder.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.618",
+  "title": "Approval for deviation.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.619",
+  "title": "Design changes.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.620",
+  "title": "Changes in quality system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.621",
+  "title": "Issue of letters of TSO design approval: Import articles.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "subpart",
+  "id": "Subpart P",
+  "title": "Special Federal Aviation Regulations",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 21,
+  "kind": "section",
+  "id": "\u00a7 21.700",
+  "title": "SFAR No. 111\u2014Lavatory Oxygen Systems.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "part",
+  "id": "Part 39",
+  "title": "Airworthiness Directives",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.1",
+  "title": "Purpose of this regulation.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.3",
+  "title": "Definition of airworthiness directives.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.5",
+  "title": "When does FAA issue airworthiness directives?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.7",
+  "title": "What is the legal effect of failing to comply with an airworthiness directive?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.9",
+  "title": "What if I operate an aircraft or use a product that does not meet the requirements of an airworthiness directive?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.11",
+  "title": "What actions do airworthiness directives require?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.13",
+  "title": "Are airworthiness directives part of the Code of Federal Regulations?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.15",
+  "title": "Does an airworthiness directive apply if the product has been changed?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.17",
+  "title": "What must I do if a change in a product affects my ability to accomplish the actions required in an airworthiness directive?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.19",
+  "title": "May I address the unsafe condition in a way other than that set out in the airworthiness directive?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.21",
+  "title": "Where can I get information about FAA-approved alternative methods of compliance?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.23",
+  "title": "May I fly my aircraft to a repair facility to do the work required by an airworthiness directive?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.25",
+  "title": "How do I get a special flight permit?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 39,
+  "kind": "section",
+  "id": "\u00a7 39.27",
+  "title": "What do I do if the airworthiness directive conflicts with the service document on which it is based?",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "part",
+  "id": "Part 147",
+  "title": "Aviation Maintenance Technician Schools",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "subpart",
+  "id": "Subpart A",
+  "title": "General",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.1",
+  "title": "Applicability.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.3",
+  "title": "Certificate required.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.5",
+  "title": "Application requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.7",
+  "title": "Duration of certificates.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.11",
+  "title": "Ratings.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "subpart",
+  "id": "Subpart B",
+  "title": "Certification and Operating Requirements",
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.13",
+  "title": "Facilities, equipment, and material requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.15",
+  "title": "Training provided at another location.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.17",
+  "title": "Training requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.19",
+  "title": "Instructor requirements.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.21",
+  "title": "Certificate of completion.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.23",
+  "title": "Quality control system.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.25",
+  "title": "Minimum passage rate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.27",
+  "title": "FAA inspection.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.29",
+  "title": "Display of certificate.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ },
+ {
+  "part": 147,
+  "kind": "section",
+  "id": "\u00a7 147.31",
+  "title": "Early testing.",
+  "reserved": false,
+  "asof": "2026-11-13"
+ }
+]

@@ -1,0 +1,7498 @@
+{
+ "source": "FAA-S-ACS-1, Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards, dated November 1, 2021, effective September 21, 2022",
+ "publisher": "Federal Aviation Administration (US Government work, public domain)",
+ "official_url": "https://www.faa.gov/training_testing/testing/acs/Aviation_Mechanic_Certification_Standards.pdf",
+ "extracted": "2026-12-06",
+ "subjects": [
+  {
+   "section": "I",
+   "letter": "A",
+   "title": "Fundamentals of Electricity and Electronics",
+   "objective": "The following knowledge, risk management, and skill elements are required for basic electricity and electronics.",
+   "elements": [
+    {
+     "code": "AM.I.A.K1",
+     "type": "Knowledge",
+     "text": "Electron theory (conventional flow vs. electron flow).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K2",
+     "type": "Knowledge",
+     "text": "Magnetism.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K3",
+     "type": "Knowledge",
+     "text": "Capacitance in a circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K4",
+     "type": "Knowledge",
+     "text": "Inductance in a circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K5",
+     "type": "Knowledge",
+     "text": "Alternating current (AC) electrical circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K6",
+     "type": "Knowledge",
+     "text": "Direct current (DC) electrical circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K7",
+     "type": "Knowledge",
+     "text": "Electrical laws and theory.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K7a",
+     "type": "Knowledge",
+     "text": "Ohm's Law",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K7b",
+     "type": "Knowledge",
+     "text": "Kirchhoff's Laws",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K7c",
+     "type": "Knowledge",
+     "text": "Watt's Law",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K7d",
+     "type": "Knowledge",
+     "text": "Faraday's Law",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K7e",
+     "type": "Knowledge",
+     "text": "Lenz's Law",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K7f",
+     "type": "Knowledge",
+     "text": "Right-hand motor rule",
+     "parent": "AM.I.A.K7"
+    },
+    {
+     "code": "AM.I.A.K8",
+     "type": "Knowledge",
+     "text": "Electrical measurement tools, principles, and procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K9",
+     "type": "Knowledge",
+     "text": "Voltage.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K9a",
+     "type": "Knowledge",
+     "text": "Regulation",
+     "parent": "AM.I.A.K9"
+    },
+    {
+     "code": "AM.I.A.K10",
+     "type": "Knowledge",
+     "text": "Current.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K11",
+     "type": "Knowledge",
+     "text": "Resistance.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K11a",
+     "type": "Knowledge",
+     "text": "Impedance",
+     "parent": "AM.I.A.K11"
+    },
+    {
+     "code": "AM.I.A.K11b",
+     "type": "Knowledge",
+     "text": "Resistance in series",
+     "parent": "AM.I.A.K11"
+    },
+    {
+     "code": "AM.I.A.K11c",
+     "type": "Knowledge",
+     "text": "Resistance in parallel",
+     "parent": "AM.I.A.K11"
+    },
+    {
+     "code": "AM.I.A.K11d",
+     "type": "Knowledge",
+     "text": "Total resistance",
+     "parent": "AM.I.A.K11"
+    },
+    {
+     "code": "AM.I.A.K12",
+     "type": "Knowledge",
+     "text": "Power.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K13",
+     "type": "Knowledge",
+     "text": "Series circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K14",
+     "type": "Knowledge",
+     "text": "Parallel circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K15",
+     "type": "Knowledge",
+     "text": "Aircraft batteries.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K16",
+     "type": "Knowledge",
+     "text": "Transformers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K17",
+     "type": "Knowledge",
+     "text": "Circuit continuity.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K18",
+     "type": "Knowledge",
+     "text": "Controlling devices, including switches and relays.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K19",
+     "type": "Knowledge",
+     "text": "Protective devices, including fuses, circuit breakers, and current limiters.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K20",
+     "type": "Knowledge",
+     "text": "Resistor types and color coding.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K21",
+     "type": "Knowledge",
+     "text": "Semiconductors, including diodes, transistors, and integrated circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K22",
+     "type": "Knowledge",
+     "text": "Digital logic, including RAM, ROM, NVRAM, logic gates, inverter, rectifier, and flip flop.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K23",
+     "type": "Knowledge",
+     "text": "Binary numbers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K24",
+     "type": "Knowledge",
+     "text": "Electrostatic discharge.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K25",
+     "type": "Knowledge",
+     "text": "Electrical circuit drawings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K26",
+     "type": "Knowledge",
+     "text": "Complex/combined circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.K27",
+     "type": "Knowledge",
+     "text": "AC and DC motors.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.R1",
+     "type": "Risk management",
+     "text": "Taking voltage, current, resistance, and capacitance measurements.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.R2",
+     "type": "Risk management",
+     "text": "Handling, storage, and inspection of different types of batteries (i.e., lead acid, NiCad, lithium ion, gel cell).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.R3",
+     "type": "Risk management",
+     "text": "High-voltage circuits (e.g., strobe lighting).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.R4",
+     "type": "Risk management",
+     "text": "Working around batteries.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S1",
+     "type": "Skill",
+     "text": "Perform circuit continuity test.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S2",
+     "type": "Skill",
+     "text": "Measure voltage.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S3",
+     "type": "Skill",
+     "text": "Measure current.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S4",
+     "type": "Skill",
+     "text": "Measure resistance.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S5",
+     "type": "Skill",
+     "text": "Test a switch or relay.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S6",
+     "type": "Skill",
+     "text": "Test a fuse or circuit breaker.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S7",
+     "type": "Skill",
+     "text": "Read and interpret aircraft electrical circuit diagrams, and symbols, including solid state devices and logic functions.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S8",
+     "type": "Skill",
+     "text": "Troubleshoot a circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S9",
+     "type": "Skill",
+     "text": "Identify symbols used in electrical and electronic schematic diagrams (e.g., grounds, shields, resistors, capacitors, fuses, circuit breakers, batteries, diodes, transistors, and integrated circuits).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S10",
+     "type": "Skill",
+     "text": "Demonstrate how to test for short-circuit and open-circuit conditions.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S11",
+     "type": "Skill",
+     "text": "Measure voltage drop across a resistor.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S12",
+     "type": "Skill",
+     "text": "Determine or measure for open electrical circuits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S13",
+     "type": "Skill",
+     "text": "Inspect an aircraft battery.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.A.S14",
+     "type": "Skill",
+     "text": "Service an aircraft battery.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "B",
+   "title": "Aircraft Drawings",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft drawings.",
+   "elements": [
+    {
+     "code": "AM.I.B.K1",
+     "type": "Knowledge",
+     "text": "Drawings, blueprints, sketches, charts, graphs, and system schematics, including commonly used lines, symbols, and terminology.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.K2",
+     "type": "Knowledge",
+     "text": "Repair or alteration of an aircraft system or component(s) using drawings, blueprints, or system schematics to determine whether it conforms to its type design.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.K3",
+     "type": "Knowledge",
+     "text": "Inspection of an aircraft system or component(s) using drawings, blueprints, or system schematics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.K4",
+     "type": "Knowledge",
+     "text": "Terms used in conjunction with aircraft drawings, blueprints, or system schematics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.R1",
+     "type": "Risk management",
+     "text": "Interpretation of plus or minus tolerances as depicted on aircraft drawings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.R2",
+     "type": "Risk management",
+     "text": "Specifications for design of alterations and repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.R3",
+     "type": "Risk management",
+     "text": "Applicability of the drawing or schematic to the particular aircraft by model and serial number.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.R4",
+     "type": "Risk management",
+     "text": "Identification of the current version and applicability of drawing being used.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S1",
+     "type": "Skill",
+     "text": "Draw a sketch of a repair or alteration.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S2",
+     "type": "Skill",
+     "text": "Identify the meaning of lines and symbols used in an aircraft drawing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S3",
+     "type": "Skill",
+     "text": "Interpret dimensions used in an aircraft drawing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S4",
+     "type": "Skill",
+     "text": "Identify changes on an aircraft drawing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S5",
+     "type": "Skill",
+     "text": "Determine material requirements from an aircraft drawing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.B.S6",
+     "type": "Skill",
+     "text": "Interpret graphs and charts.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "C",
+   "title": "Weight and Balance",
+   "objective": "The following knowledge, risk management, and skill elements are required for weight and balance.",
+   "elements": [
+    {
+     "code": "AM.I.C.K1",
+     "type": "Knowledge",
+     "text": "Weight and balance terminology.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K2",
+     "type": "Knowledge",
+     "text": "Purpose for weighing an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K3",
+     "type": "Knowledge",
+     "text": "Weighing procedures, including the general preparations for weighing, with emphasis on aircraft weighing area considerations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K4",
+     "type": "Knowledge",
+     "text": "Procedures for calculation of the following: arm, positive or negative moment, center of gravity (CG), or moment index.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K5",
+     "type": "Knowledge",
+     "text": "Purpose and application of weight and CG limits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K6",
+     "type": "Knowledge",
+     "text": "Purpose of determining CG.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K7",
+     "type": "Knowledge",
+     "text": "Adverse loading considerations and how to calculate if adverse loading causes an out-of-limit condition.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K8",
+     "type": "Knowledge",
+     "text": "Determine proper empty weight configuration.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K9",
+     "type": "Knowledge",
+     "text": "Proper ballast placement.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.K10",
+     "type": "Knowledge",
+     "text": "Jacking an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.R1",
+     "type": "Risk management",
+     "text": "Situations and conditions when jacking an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.R2",
+     "type": "Risk management",
+     "text": "Aircraft weighing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.R3",
+     "type": "Risk management",
+     "text": "Use of scales.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.R4",
+     "type": "Risk management",
+     "text": "Aerodynamic effect of CG that is forward or aft of CG limits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.R5",
+     "type": "Risk management",
+     "text": "Aerodynamic and performance effects of weight in excess of limits.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S1",
+     "type": "Skill",
+     "text": "Research and explain the procedures for weighing an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S2",
+     "type": "Skill",
+     "text": "Perform weight and balance calculations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S3",
+     "type": "Skill",
+     "text": "Calculate ballast weight shift and required weight location.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S4",
+     "type": "Skill",
+     "text": "Check aircraft weighing scales for calibration.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S5",
+     "type": "Skill",
+     "text": "Calculate weight and balance for an aircraft after an equipment change.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S6",
+     "type": "Skill",
+     "text": "Compute forward and aft loaded CG limit.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S7",
+     "type": "Skill",
+     "text": "Create a maintenance record for a weight and balance change.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S8",
+     "type": "Skill",
+     "text": "Compute the empty weight and empty weight CG of an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S9",
+     "type": "Skill",
+     "text": "Calculate the moment of an item of equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S10",
+     "type": "Skill",
+     "text": "Identify tare items.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S11",
+     "type": "Skill",
+     "text": "Locate weight and balance information.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S12",
+     "type": "Skill",
+     "text": "Locate datum.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S13",
+     "type": "Skill",
+     "text": "Locate weight and balance placarding and limitation requirements for an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S14",
+     "type": "Skill",
+     "text": "Revise an aircraft equipment list after equipment change.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S15",
+     "type": "Skill",
+     "text": "Calculate the change needed to correct an out of balance condition.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S16",
+     "type": "Skill",
+     "text": "Determine an aircraft\u2019s CG range using aircraft specifications, Type Certificate Data Sheets (TCDSs), and aircraft listings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.C.S17",
+     "type": "Skill",
+     "text": "Calculate a weight change and complete required records.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "D",
+   "title": "Fluid Lines and Fittings",
+   "objective": "The following knowledge, risk management, and skill elements are required for fluid lines and fittings.",
+   "elements": [
+    {
+     "code": "AM.I.D.K1",
+     "type": "Knowledge",
+     "text": "Tubing and hose materials, applications, sizes, and fittings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.K2",
+     "type": "Knowledge",
+     "text": "Rigid line or flexible hose material identification.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.K3",
+     "type": "Knowledge",
+     "text": "Rigid line fabrication, installation, and inspection techniques/practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.K4",
+     "type": "Knowledge",
+     "text": "Flexible hose fabrication, installation, and inspection techniques/practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.K5",
+     "type": "Knowledge",
+     "text": "Importance of using a torque wrench when securing fluid hose and line fittings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.K6",
+     "type": "Knowledge",
+     "text": "Use of torque seal or similar witness techniques after installing critical fluid hose and line fittings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R1",
+     "type": "Risk management",
+     "text": "System configuration prior to and during maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R2",
+     "type": "Risk management",
+     "text": "Use of required safety equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R3",
+     "type": "Risk management",
+     "text": "Hazardous fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R4",
+     "type": "Risk management",
+     "text": "High-pressure fluid systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R5",
+     "type": "Risk management",
+     "text": "A twisted hose.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R6",
+     "type": "Risk management",
+     "text": "A loosened fitting or a hose that has moved out of position.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.R7",
+     "type": "Risk management",
+     "text": "Use of tools while applying torque to a fluid line.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S1",
+     "type": "Skill",
+     "text": "Fabricate a rigid line with a flare and a bend.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S2",
+     "type": "Skill",
+     "text": "Install an aircraft rigid line.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S3",
+     "type": "Skill",
+     "text": "Install an aircraft flexible hose.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S4",
+     "type": "Skill",
+     "text": "Perform a rigid line or flexible hose inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S5",
+     "type": "Skill",
+     "text": "Identify installation and security requirements for rigid lines and flexible hoses.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S6",
+     "type": "Skill",
+     "text": "Identify fluid lines, pneumatic lines, and fittings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S7",
+     "type": "Skill",
+     "text": "Fabricate a flexible hose.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.D.S8",
+     "type": "Skill",
+     "text": "Fabricate a flareless-fitting-tube connection. 6 I. General",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "E",
+   "title": "Aircraft Materials, Hardware, and Processes",
+   "objective": "The following knowledge, risk management, and skill elements are required for materials, hardware, and processes.",
+   "elements": [
+    {
+     "code": "AM.I.E.K1",
+     "type": "Knowledge",
+     "text": "Materials commonly used in aircraft and their general application.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K2",
+     "type": "Knowledge",
+     "text": "Heat treatment and metal working processes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K3",
+     "type": "Knowledge",
+     "text": "Forces placed on aircraft materials (e.g., tension, compression, torsion, bending, strain, and shear).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K4",
+     "type": "Knowledge",
+     "text": "Hardware commonly used in aircraft (e.g., bolts, nuts, screws, pins, washers, turnlock fasteners, cables, cable fittings, and rigid line couplings).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K5",
+     "type": "Knowledge",
+     "text": "Safety wire and safety clip requirements and techniques.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K6",
+     "type": "Knowledge",
+     "text": "Precision measurement tools, principles, and procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K7",
+     "type": "Knowledge",
+     "text": "Soldering preparation, types of solder, and flux usage.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K8",
+     "type": "Knowledge",
+     "text": "Torquing tools, principles, and procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K9",
+     "type": "Knowledge",
+     "text": "Suitability and compatibility of materials and hardware used for maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K10",
+     "type": "Knowledge",
+     "text": "Relationship between torque and fastener preload.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K11",
+     "type": "Knowledge",
+     "text": "Identification markings on materials and hardware.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K12",
+     "type": "Knowledge",
+     "text": "Characteristics of acceptable welds.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K13",
+     "type": "Knowledge",
+     "text": "Characteristics of unacceptable welds.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.K14",
+     "type": "Knowledge",
+     "text": "Procedures for weld repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.R1",
+     "type": "Risk management",
+     "text": "Use of personal protective equipment (PPE).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.R2",
+     "type": "Risk management",
+     "text": "Improper torque.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.R3",
+     "type": "Risk management",
+     "text": "Used hardware or suspected unapproved parts (SUPS).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.R4",
+     "type": "Risk management",
+     "text": "Torquing techniques on critical, highly-stressed fasteners.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S1",
+     "type": "Skill",
+     "text": "Install safety wire on nuts, bolts, and turnbuckles.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S2",
+     "type": "Skill",
+     "text": "Determine and properly torque aircraft hardware.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S3",
+     "type": "Skill",
+     "text": "Inspect and check welds.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S4",
+     "type": "Skill",
+     "text": "Identify aircraft materials and hardware based on manufacturer\u2019s markings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S5",
+     "type": "Skill",
+     "text": "Select and install aircraft bolts.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S6",
+     "type": "Skill",
+     "text": "Make precision measurements with an instrument that has a Vernier scale.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S7",
+     "type": "Skill",
+     "text": "Check the concentricity of a shaft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S8",
+     "type": "Skill",
+     "text": "Identify aircraft control cable components.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S9",
+     "type": "Skill",
+     "text": "Fabricate a cable assembly using a swaged-end fitting.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S10",
+     "type": "Skill",
+     "text": "Select the correct aluminum alloy for a structural repair.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S11",
+     "type": "Skill",
+     "text": "Identify rivets by physical characteristics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S12",
+     "type": "Skill",
+     "text": "Determine suitability of materials for aircraft repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S13",
+     "type": "Skill",
+     "text": "Distinguish between heat-treated and non-heat-treated aluminum alloys.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.E.S14",
+     "type": "Skill",
+     "text": "Check for proper calibration of a micrometer.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "F",
+   "title": "Ground Operations and Servicing",
+   "objective": "The following knowledge, risk management, and skill elements are required for ground operations and servicing.",
+   "elements": [
+    {
+     "code": "AM.I.F.K1",
+     "type": "Knowledge",
+     "text": "Aircraft towing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K2",
+     "type": "Knowledge",
+     "text": "Aircraft securing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K3",
+     "type": "Knowledge",
+     "text": "Aviation fueling/defueling procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K4",
+     "type": "Knowledge",
+     "text": "Airport operation area procedures and ATC communications, including runway incursion prevention.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K5",
+     "type": "Knowledge",
+     "text": "Engine starting, ground operation, and aircraft taxiing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K6",
+     "type": "Knowledge",
+     "text": "Types/classes of fire extinguishers and procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K7",
+     "type": "Knowledge",
+     "text": "Aircraft oil, hydraulic and pneumatic, and deicing servicing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K8",
+     "type": "Knowledge",
+     "text": "Oxygen system servicing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K9",
+     "type": "Knowledge",
+     "text": "Characteristics of aviation gasoline and turbine fuels, including basic types and means of identification.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K10",
+     "type": "Knowledge",
+     "text": "Fuel additives commonly used in the field.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K11",
+     "type": "Knowledge",
+     "text": "Use of approved grades/types of fuel in aircraft engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K12",
+     "type": "Knowledge",
+     "text": "Tool and hardware use and accountability.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K13",
+     "type": "Knowledge",
+     "text": "Material handling.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K14",
+     "type": "Knowledge",
+     "text": "Parts protections.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K15",
+     "type": "Knowledge",
+     "text": "Hazardous materials, Safety Data Sheets (SDS), and PPE.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.K16",
+     "type": "Knowledge",
+     "text": "Foreign object damage effects.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R1",
+     "type": "Risk management",
+     "text": "Preparing to tow an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R2",
+     "type": "Risk management",
+     "text": "Connecting external power equipment to an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R3",
+     "type": "Risk management",
+     "text": "Fueling/defueling ungrounded aircraft or using improper equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R4",
+     "type": "Risk management",
+     "text": "Misfueling and using incorrect or contaminated fuel.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R5",
+     "type": "Risk management",
+     "text": "Oxygen system servicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R6",
+     "type": "Risk management",
+     "text": "Engine start/run-up without using a checklist.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R7",
+     "type": "Risk management",
+     "text": "Engine starting and ground operations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R8",
+     "type": "Risk management",
+     "text": "Engine starting and operation while troubleshooting or adjusting engine controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R9",
+     "type": "Risk management",
+     "text": "Ground operation of an aircraft engine with cowling removed contrary to manufacturer instructions.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.R10",
+     "type": "Risk management",
+     "text": "Ground operation of aircraft in the vicinity of other aircraft or ground support equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S1",
+     "type": "Skill",
+     "text": "Perform a foreign object damage control procedure.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S2",
+     "type": "Skill",
+     "text": "Connect external power to an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S3",
+     "type": "Skill",
+     "text": "Prepare an aircraft for towing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S4",
+     "type": "Skill",
+     "text": "Use appropriate hand signals for the movement of aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S5",
+     "type": "Skill",
+     "text": "Inspect an aircraft fuel system for water and foreign object debris (FOD) contamination.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S6",
+     "type": "Skill",
+     "text": "Identify different grades of aviation fuel.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S7",
+     "type": "Skill",
+     "text": "Select an approved fuel for an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S8",
+     "type": "Skill",
+     "text": "Prepare an aircraft for fueling.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S9",
+     "type": "Skill",
+     "text": "Follow a checklist to start up or shut down an aircraft reciprocating or turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S10",
+     "type": "Skill",
+     "text": "Identify procedures for extinguishing fires in an engine induction system.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S11",
+     "type": "Skill",
+     "text": "Secure an aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.F.S12",
+     "type": "Skill",
+     "text": "Locate and explain procedures for securing a turbine-powered aircraft after engine shutdown.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "G",
+   "title": "Cleaning and Corrosion Control",
+   "objective": "The following knowledge, risk management, and skill elements are required for cleaning and corrosion control.",
+   "elements": [
+    {
+     "code": "AM.I.G.K1",
+     "type": "Knowledge",
+     "text": "Aircraft cleaning procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K2",
+     "type": "Knowledge",
+     "text": "Corrosion theory and causation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K3",
+     "type": "Knowledge",
+     "text": "Types and effects of corrosion.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K4",
+     "type": "Knowledge",
+     "text": "Corrosion-prone areas in aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K5",
+     "type": "Knowledge",
+     "text": "Corrosion preventive maintenance procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K6",
+     "type": "Knowledge",
+     "text": "Corrosion identification and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K7",
+     "type": "Knowledge",
+     "text": "Corrosion removal and treatment procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K8",
+     "type": "Knowledge",
+     "text": "Corrosion preventive compounds (CPC) (e.g., waxy sealants, thin-film dielectrics).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K9",
+     "type": "Knowledge",
+     "text": "Selection of optimal CPC and frequency of treatment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K10",
+     "type": "Knowledge",
+     "text": "Use of high-pressure application equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K11",
+     "type": "Knowledge",
+     "text": "Improper use of cleaners on aluminum or composite materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K12",
+     "type": "Knowledge",
+     "text": "Dissimilar metals causing accelerated corrosion and role of protective barriers to mitigate this risk.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K13",
+     "type": "Knowledge",
+     "text": "Conversion coatings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K14",
+     "type": "Knowledge",
+     "text": "Materials used for protection of airframe structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K15",
+     "type": "Knowledge",
+     "text": "Primer materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K16",
+     "type": "Knowledge",
+     "text": "Topcoat materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K17",
+     "type": "Knowledge",
+     "text": "Surface preparation for a desired finishing material.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K18",
+     "type": "Knowledge",
+     "text": "Effects of ambient conditions on finishing materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K19",
+     "type": "Knowledge",
+     "text": "Effects of improper surface preparation on finishing materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K20",
+     "type": "Knowledge",
+     "text": "Regulatory requirements for replacing identification, registration markings, and placards.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K21",
+     "type": "Knowledge",
+     "text": "Inspection of aircraft finishes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K22",
+     "type": "Knowledge",
+     "text": "Safety practices/precautions when using finishing materials (e.g., PPE, fire prevention).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K23",
+     "type": "Knowledge",
+     "text": "Finishing materials application techniques and practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.K24",
+     "type": "Knowledge",
+     "text": "Control surface balance considerations after refinishing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R1",
+     "type": "Risk management",
+     "text": "Health concerns when using paints, solvents, finishing materials, and processes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R2",
+     "type": "Risk management",
+     "text": "Ventilation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R3",
+     "type": "Risk management",
+     "text": "Identification of materials and processes to be used for cleaning or corrosion treatment on a given part or structure to prevent further damage.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R4",
+     "type": "Risk management",
+     "text": "SDS PPE instructions for products during removal and treatment of corrosion.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R5",
+     "type": "Risk management",
+     "text": "Working with flammable chemicals.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R6",
+     "type": "Risk management",
+     "text": "Disposal of chemicals and waste materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R7",
+     "type": "Risk management",
+     "text": "Use of PPE when working with paints and solvents.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.R8",
+     "type": "Risk management",
+     "text": "Application of finishing materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S1",
+     "type": "Skill",
+     "text": "Perform a portion of an aircraft corrosion inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S2",
+     "type": "Skill",
+     "text": "Identify, select, and use aircraft corrosion prevention/cleaning materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S3",
+     "type": "Skill",
+     "text": "Apply corrosion prevention/coating materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S4",
+     "type": "Skill",
+     "text": "Inspect finishes and identify defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S5",
+     "type": "Skill",
+     "text": "Inspect an aircraft compartment for corrosion.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S6",
+     "type": "Skill",
+     "text": "Identify procedures to clean and protect plastics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S7",
+     "type": "Skill",
+     "text": "Determine location and size requirements for aircraft registration numbers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S8",
+     "type": "Skill",
+     "text": "Prepare composite surface for painting.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S9",
+     "type": "Skill",
+     "text": "Identify finishing materials and appropriate thinners.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S10",
+     "type": "Skill",
+     "text": "Layout and mask a surface in preparation for painting.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S11",
+     "type": "Skill",
+     "text": "Prepare metal surface for painting.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S12",
+     "type": "Skill",
+     "text": "Determine what paint system can be used on a given aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S13",
+     "type": "Skill",
+     "text": "Apply etch solution and conversion coating.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.G.S14",
+     "type": "Skill",
+     "text": "Identify types of protective finishes.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "H",
+   "title": "Mathematics",
+   "objective": "The following knowledge, risk management, and skill elements are required for mathematics as it relates to aircraft maintenance.",
+   "elements": [
+    {
+     "code": "AM.I.H.K1",
+     "type": "Knowledge",
+     "text": "Areas of various geometrical shapes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K2",
+     "type": "Knowledge",
+     "text": "Volumes of various geometrical shapes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K3",
+     "type": "Knowledge",
+     "text": "Definitions, descriptions and use of geometrical terms, including but not limited to any of the following: polygon, pi, diameter, radius, and hypotenuse.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K4",
+     "type": "Knowledge",
+     "text": "Ratio problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K5",
+     "type": "Knowledge",
+     "text": "Proportion and percentage problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K6",
+     "type": "Knowledge",
+     "text": "Algebraic operations, including examples of where or how they may be used in relation to aircraft maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K7",
+     "type": "Knowledge",
+     "text": "Conditions or areas in which metric conversion may be necessary.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K8",
+     "type": "Knowledge",
+     "text": "Scientific (exponential) notation, decimal notation, fractional notation, binary notation, and conversion between these various forms of numeric notation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K9",
+     "type": "Knowledge",
+     "text": "Rounding numbers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K10",
+     "type": "Knowledge",
+     "text": "Powers and special powers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K11",
+     "type": "Knowledge",
+     "text": "Measurement systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K12",
+     "type": "Knowledge",
+     "text": "Use of positive and negative integers in mathematical operations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.K13",
+     "type": "Knowledge",
+     "text": "Basic mathematic functions (addition, subtraction, multiplication, division).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.R1",
+     "type": "Risk management",
+     "text": "Precedence of operations when solving an algebraic equation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.R2",
+     "type": "Risk management",
+     "text": "Use of both positive and negative integers in mathematical operations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.R3",
+     "type": "Risk management",
+     "text": "Rounding off calculations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S1",
+     "type": "Skill",
+     "text": "Determine the square root of given numbers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S2",
+     "type": "Skill",
+     "text": "Compute the volume of a cylinder.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S3",
+     "type": "Skill",
+     "text": "Compute the area of a wing.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S4",
+     "type": "Skill",
+     "text": "Calculate the volume of a shape, such as a baggage compartment or fuel tank.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S5",
+     "type": "Skill",
+     "text": "Convert between fractional and decimal numbers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S6",
+     "type": "Skill",
+     "text": "Compare two numerical values using ratios.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S7",
+     "type": "Skill",
+     "text": "Compute compression ratio.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.H.S8",
+     "type": "Skill",
+     "text": "Compute the torque value when converting from inch-pounds to foot-pounds or from foot-pounds to inch-pounds.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "I",
+   "title": "Regulations, Maintenance Forms, Records, and Publications",
+   "objective": "The following knowledge, risk management, and skill elements are required for regulations, maintenance forms, records, and publications.",
+   "elements": [
+    {
+     "code": "AM.I.I.K1",
+     "type": "Knowledge",
+     "text": "Privileges and limitations of a mechanic certificate.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K2",
+     "type": "Knowledge",
+     "text": "Recent experience requirements and how to re-establish once lost.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K3",
+     "type": "Knowledge",
+     "text": "Maintenance record entry for approval for return to service after maintenance and alterations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K4",
+     "type": "Knowledge",
+     "text": "Maintenance record entry for approval for return to service after inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K5",
+     "type": "Knowledge",
+     "text": "The purpose and use of FAA forms (e.g., FAA Forms 337, 8010-4, 8100-2, 8130-3).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K6",
+     "type": "Knowledge",
+     "text": "Maintenance terminology as defined in 14 CFR part 1 (e.g., time in service, maintenance, preventive maintenance, major alteration, major repair, minor alteration, minor repair).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K7",
+     "type": "Knowledge",
+     "text": "Criteria and responsibility for determining whether a repair or alteration is major or minor.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K8",
+     "type": "Knowledge",
+     "text": "The regulatory framework, including general subject matter of the parts of 14 CFR relevant to aircraft maintenance and mechanics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K9",
+     "type": "Knowledge",
+     "text": "Agency publications and guidance materials, including aircraft specifications, TCDSs, advisory circulars (AC), and airworthiness directives (AD).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K10",
+     "type": "Knowledge",
+     "text": "Alternative Method of Compliance (AMOC) for an AD.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K11",
+     "type": "Knowledge",
+     "text": "Manufacturer publications, including maintenance manuals, service bulletins, maintenance alerts, and master minimum equipment lists.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K12",
+     "type": "Knowledge",
+     "text": "FAA databases and resources available, including TCDSs and supplemental type certificates.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K13",
+     "type": "Knowledge",
+     "text": "Compliance requirements for manufacturer-specified methods, techniques, and practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K14",
+     "type": "Knowledge",
+     "text": "Compliance requirements for manufacturer-specified maintenance and inspection intervals.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K15",
+     "type": "Knowledge",
+     "text": "FAA-approved maintenance data, including maintenance manuals and other methods, techniques, and practices acceptable by the administrator.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K16",
+     "type": "Knowledge",
+     "text": "Difference between approved data and acceptable data, and when each is required.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K17",
+     "type": "Knowledge",
+     "text": "FAA-approved airworthiness limitations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K18",
+     "type": "Knowledge",
+     "text": "Alert, caution, and warning indications; and the basic definition of warnings, cautions, and notes that are used in maintenance and operating manuals.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K19",
+     "type": "Knowledge",
+     "text": "Inoperative equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K20",
+     "type": "Knowledge",
+     "text": "Discrepancy records or placards.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K21",
+     "type": "Knowledge",
+     "text": "Usable on (effectivity) codes in parts manuals.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K22",
+     "type": "Knowledge",
+     "text": "Methods used to establish the serial number effectivity of an item.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.K23",
+     "type": "Knowledge",
+     "text": "Mechanic address change notification procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.R1",
+     "type": "Risk management",
+     "text": "Completeness or accuracy of documentation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.R2",
+     "type": "Risk management",
+     "text": "Use of SDS.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.R3",
+     "type": "Risk management",
+     "text": "Complacency during documentation phase of maintenance procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.R4",
+     "type": "Risk management",
+     "text": "Adherence to warnings, cautions, or notes in maintenance and operational manuals.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.R5",
+     "type": "Risk management",
+     "text": "Determination of component applicability to a given aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S1",
+     "type": "Skill",
+     "text": "Complete an FAA Form 337 for a major repair or alteration.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S2",
+     "type": "Skill",
+     "text": "Examine an FAA Form 337 for accuracy.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S3",
+     "type": "Skill",
+     "text": "Determine an aircraft's inspection status by reviewing the aircraft's maintenance records.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S4",
+     "type": "Skill",
+     "text": "Complete an aircraft maintenance record entry for the compliance of a reoccurring AD for a specific airframe, aircraft engine, appliance, or propeller.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S5",
+     "type": "Skill",
+     "text": "Compare an equipment list for an aircraft to equipment installed.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S6",
+     "type": "Skill",
+     "text": "Locate applicable FAA aircraft specifications and FAA TCDS for an aircraft or component.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S7",
+     "type": "Skill",
+     "text": "Complete an aircraft maintenance record entry for return to service.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S8",
+     "type": "Skill",
+     "text": "Determine applicability of an AD.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S9",
+     "type": "Skill",
+     "text": "Check a Technical Standard Order (TSO) or part manufacturing authorization for the proper markings.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S10",
+     "type": "Skill",
+     "text": "Use a manufacturer\u2019s illustrated parts catalog to locate a specific part number and applicability.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S11",
+     "type": "Skill",
+     "text": "Locate supplemental type certificates applicable to a specific aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S12",
+     "type": "Skill",
+     "text": "Determine the conformity of aircraft instrument range markings and placarding.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S13",
+     "type": "Skill",
+     "text": "Determine approved replacement parts for installation on a given aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S14",
+     "type": "Skill",
+     "text": "Determine maximum allowable weight of a specific aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S15",
+     "type": "Skill",
+     "text": "Determine whether a given repair or alteration is major or minor.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S16",
+     "type": "Skill",
+     "text": "Determine applicability of approved data for a major repair.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S17",
+     "type": "Skill",
+     "text": "Explain the difference between \u201capproved data\u201d (required for major repair/alteration) and \u201cacceptable data\u201d (required for minor repair/alteration).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.I.S18",
+     "type": "Skill",
+     "text": "Complete a 100-hour inspection aircraft maintenance record entry.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "J",
+   "title": "Physics for Aviation",
+   "objective": "The following knowledge, risk management, and skill elements are required for aviation physics.",
+   "elements": [
+    {
+     "code": "AM.I.J.K1",
+     "type": "Knowledge",
+     "text": "Matter and energy.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K2",
+     "type": "Knowledge",
+     "text": "Work, power, force, and motion.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K3",
+     "type": "Knowledge",
+     "text": "Simple machines and mechanics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K4",
+     "type": "Knowledge",
+     "text": "Heat and pressure.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K5",
+     "type": "Knowledge",
+     "text": "Bernoulli\u2019s Principle.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K6",
+     "type": "Knowledge",
+     "text": "Newton\u2019s Law of Motion.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K7",
+     "type": "Knowledge",
+     "text": "Gas law and fluid mechanics.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K8",
+     "type": "Knowledge",
+     "text": "Theory of flight (aerodynamics).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K9",
+     "type": "Knowledge",
+     "text": "Standard atmosphere and factors affecting atmospheric conditions.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K10",
+     "type": "Knowledge",
+     "text": "Primary and secondary aircraft flight controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K11",
+     "type": "Knowledge",
+     "text": "Additional aerodynamic devices, including vortex generators, wing fences, and stall strips.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K12",
+     "type": "Knowledge",
+     "text": "Relationship between temperature, density, weight, and volume.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.K13",
+     "type": "Knowledge",
+     "text": "Force, area, or pressure in a specific application.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.R1",
+     "type": "Risk management",
+     "text": "Changes in aircraft and engine performance due to density altitude.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.R2",
+     "type": "Risk management",
+     "text": "Effect a repair can have on a flight surface.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.R3",
+     "type": "Risk management",
+     "text": "Use of performance/testing data.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.R4",
+     "type": "Risk management",
+     "text": "Use of related units of measure (e.g., Celsius vs. Fahrenheit).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S1",
+     "type": "Skill",
+     "text": "Convert temperature units (e.g., from Celsius to Fahrenheit).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S2",
+     "type": "Skill",
+     "text": "Determine density altitude.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S3",
+     "type": "Skill",
+     "text": "Determine pressure altitude.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S4",
+     "type": "Skill",
+     "text": "Calculate force, area, or pressure in a specific application.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S5",
+     "type": "Skill",
+     "text": "Demonstrate the mechanical advantage of various types of levers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S6",
+     "type": "Skill",
+     "text": "Design an inclined plane on paper, indicating the mechanical advantage.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S7",
+     "type": "Skill",
+     "text": "Identify changes in pressure and velocity as a fluid passes through a venturi.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.J.S8",
+     "type": "Skill",
+     "text": "Calculate horsepower.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "K",
+   "title": "Inspection Concepts and Techniques",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft inspection concepts and techniques.",
+   "elements": [
+    {
+     "code": "AM.I.K.K1",
+     "type": "Knowledge",
+     "text": "Measuring tools, including calipers, micrometers, and gauges.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.K2",
+     "type": "Knowledge",
+     "text": "Calibration and tool accuracy requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.K3",
+     "type": "Knowledge",
+     "text": "Nondestructive Testing (NDT) procedures and methods.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.K4",
+     "type": "Knowledge",
+     "text": "Aircraft inspection programs (e.g., progressive, 100-hour, annual, and other FAA-approved inspections).",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.K5",
+     "type": "Knowledge",
+     "text": "Aircraft inspection methods and tools for materials, hardware, and processes.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.R1",
+     "type": "Risk management",
+     "text": "Demagnetizing a component following a magnetic particle inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.R2",
+     "type": "Risk management",
+     "text": "Using precision measuring instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.R3",
+     "type": "Risk management",
+     "text": "Calibration of precision measuring equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.R4",
+     "type": "Risk management",
+     "text": "Selection of inspection techniques.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.R5",
+     "type": "Risk management",
+     "text": "Damage prevention to aircraft components and test equipment when using an ohmmeter.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S1",
+     "type": "Skill",
+     "text": "Use Vernier calipers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S2",
+     "type": "Skill",
+     "text": "Use micrometers.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S3",
+     "type": "Skill",
+     "text": "Use measurement gauges.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S4",
+     "type": "Skill",
+     "text": "Perform a visual inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S5",
+     "type": "Skill",
+     "text": "Perform a dye penetrant inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S6",
+     "type": "Skill",
+     "text": "Inspect aircraft for compliance with an AD.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S7",
+     "type": "Skill",
+     "text": "Identify NDT methods for composite, surface metal, and subsurface metal defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.K.S8",
+     "type": "Skill",
+     "text": "Perform a tap test on a composite component.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "I",
+   "letter": "L",
+   "title": "Human Factors",
+   "objective": "The following knowledge, risk management, and skill elements are required for human factors.",
+   "elements": [
+    {
+     "code": "AM.I.L.K1",
+     "type": "Knowledge",
+     "text": "Safety culture and organizational factors.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K2",
+     "type": "Knowledge",
+     "text": "Human error principles.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K3",
+     "type": "Knowledge",
+     "text": "Event investigation.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K4",
+     "type": "Knowledge",
+     "text": "Human performance and limitations.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K5",
+     "type": "Knowledge",
+     "text": "Physical and social environment.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K6",
+     "type": "Knowledge",
+     "text": "Communication/reporting of hazards.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K7",
+     "type": "Knowledge",
+     "text": "Teamwork and leadership.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K8",
+     "type": "Knowledge",
+     "text": "Professionalism and integrity.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K9",
+     "type": "Knowledge",
+     "text": "Shift and task turnover.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K10",
+     "type": "Knowledge",
+     "text": "Conditions/preconditions for unsafe acts.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.K11",
+     "type": "Knowledge",
+     "text": "Types of human errors.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.R1",
+     "type": "Risk management",
+     "text": "Selective reporting of hazards.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.R2",
+     "type": "Risk management",
+     "text": "Fatigue management and fitness for duty.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.R3",
+     "type": "Risk management",
+     "text": "Non-invasive, condition-monitoring technologies.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.S1",
+     "type": "Skill",
+     "text": "File a Malfunction or Defect Report.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.S2",
+     "type": "Skill",
+     "text": "Brief a shift turnover for continuity of work.",
+     "parent": null
+    },
+    {
+     "code": "AM.I.L.S3",
+     "type": "Skill",
+     "text": "Locate information regarding human factors errors.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "A",
+   "title": "Metallic Structures",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft metallic structures.",
+   "elements": [
+    {
+     "code": "AM.II.A.K1",
+     "type": "Knowledge",
+     "text": "Inspection/testing of metal structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K2",
+     "type": "Knowledge",
+     "text": "Types of sheet metal defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K3",
+     "type": "Knowledge",
+     "text": "Selection of sheet metal repair materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K4",
+     "type": "Knowledge",
+     "text": "Layout, forming, and drilling of sheet metal components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K5",
+     "type": "Knowledge",
+     "text": "Selection of rivets, hardware, and fasteners for a sheet metal repair.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K6",
+     "type": "Knowledge",
+     "text": "Heat treatment processes for aluminum.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K7",
+     "type": "Knowledge",
+     "text": "Rivet layout.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K8",
+     "type": "Knowledge",
+     "text": "Rivet removal and installation methods.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K9",
+     "type": "Knowledge",
+     "text": "Maintenance safety practices/precautions for sheet metal repairs or fabrications.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K10",
+     "type": "Knowledge",
+     "text": "Flame welding gases.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K11",
+     "type": "Knowledge",
+     "text": "Storage/handling of welding gases.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K12",
+     "type": "Knowledge",
+     "text": "Flame welding practices and techniques.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K13",
+     "type": "Knowledge",
+     "text": "Inert-gas welding practices and techniques.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K14",
+     "type": "Knowledge",
+     "text": "Purpose and types of shielding gases.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K15",
+     "type": "Knowledge",
+     "text": "Types of steel tubing welding repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K16",
+     "type": "Knowledge",
+     "text": "Procedures for weld repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.K17",
+     "type": "Knowledge",
+     "text": "Types of structures and their characteristics.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.R1",
+     "type": "Risk management",
+     "text": "Selection of repair materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.R2",
+     "type": "Risk management",
+     "text": "Utilizing maintenance safety practices/precautions for sheet metal structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.R3",
+     "type": "Risk management",
+     "text": "Use of PPE when working with sheet metal structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.R4",
+     "type": "Risk management",
+     "text": "Handling, storage, and use of compressed gas bottles.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.R5",
+     "type": "Risk management",
+     "text": "Use of electric welding equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S1",
+     "type": "Skill",
+     "text": "Install and remove solid rivets.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S2",
+     "type": "Skill",
+     "text": "Install and remove a blind rivet.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S3",
+     "type": "Skill",
+     "text": "Determine applicability of sheet metal for a repair in a specific application.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S4",
+     "type": "Skill",
+     "text": "Select and install special purpose fasteners.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S5",
+     "type": "Skill",
+     "text": "Design a repair using a manufacturer's structural repair manual.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S6",
+     "type": "Skill",
+     "text": "Prepare and install a patch to repair an aircraft or component.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S7",
+     "type": "Skill",
+     "text": "Make a drawing of a repair, including the number of rivets and size of sheet metal required.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S8",
+     "type": "Skill",
+     "text": "Remove a repair that was installed with rivets.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S9",
+     "type": "Skill",
+     "text": "Trim and form a piece of sheet metal to fit a prepared area.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S10",
+     "type": "Skill",
+     "text": "Fabricate an aluminum part in accordance with a drawing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S11",
+     "type": "Skill",
+     "text": "Determine a rivet pattern for a specific repair.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S12",
+     "type": "Skill",
+     "text": "Countersink rivet holes in sheet metal.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S13",
+     "type": "Skill",
+     "text": "Perform a repair on a damaged aluminum sheet.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.A.S14",
+     "type": "Skill",
+     "text": "Determine extent of damage and decide if metallic structure is repairable.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "B",
+   "title": "Non-Metallic Structures",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft non-metallic structures.",
+   "elements": [
+    {
+     "code": "AM.II.B.K1",
+     "type": "Knowledge",
+     "text": "Wood structures, including inspection techniques, tools, and practices for wood structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K2",
+     "type": "Knowledge",
+     "text": "Effects of moisture/humidity on wood and fabric coverings.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K3",
+     "type": "Knowledge",
+     "text": "Types and general characteristics of wood used in aircraft structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K4",
+     "type": "Knowledge",
+     "text": "Permissible substitutes and other materials used in the construction and repair of wood structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K5",
+     "type": "Knowledge",
+     "text": "Acceptable and unacceptable wood defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K6",
+     "type": "Knowledge",
+     "text": "Wood repair techniques and practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K7",
+     "type": "Knowledge",
+     "text": "Factors used in determining the proper type covering material.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K8",
+     "type": "Knowledge",
+     "text": "Types of approved aircraft covering material.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K9",
+     "type": "Knowledge",
+     "text": "Seams commonly used with aircraft covering.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K10",
+     "type": "Knowledge",
+     "text": "Covering textile terms.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K11",
+     "type": "Knowledge",
+     "text": "Structure surface preparation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K12",
+     "type": "Knowledge",
+     "text": "Covering methods commonly used.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K13",
+     "type": "Knowledge",
+     "text": "Covering means of attachment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K14",
+     "type": "Knowledge",
+     "text": "Areas on aircraft covering most susceptible to deterioration.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K15",
+     "type": "Knowledge",
+     "text": "Aircraft covering preservation/restoration.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K16",
+     "type": "Knowledge",
+     "text": "Inspection of aircraft covering.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K17",
+     "type": "Knowledge",
+     "text": "Covering repair techniques and practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K18",
+     "type": "Knowledge",
+     "text": "Inspection/testing of composite structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K19",
+     "type": "Knowledge",
+     "text": "Types of composite structure defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K20",
+     "type": "Knowledge",
+     "text": "Composite structure fiber, core, and matrix materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K21",
+     "type": "Knowledge",
+     "text": "Composite materials storage practices and shelf life.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K22",
+     "type": "Knowledge",
+     "text": "Composite repair methods, techniques, fasteners, and practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K23",
+     "type": "Knowledge",
+     "text": "Thermoplastic material inspection/types of defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K24",
+     "type": "Knowledge",
+     "text": "Thermoplastic material storage and handling.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K25",
+     "type": "Knowledge",
+     "text": "Thermoplastic material installation procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K26",
+     "type": "Knowledge",
+     "text": "Care and maintenance of windows.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K27",
+     "type": "Knowledge",
+     "text": "Window temporary and permanent repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K28",
+     "type": "Knowledge",
+     "text": "Maintenance safety practices/precautions for composite materials/structures, and windows.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.K29",
+     "type": "Knowledge",
+     "text": "Inspecting restraints and upholstery.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R1",
+     "type": "Risk management",
+     "text": "Selection of glue (adhesive) or fasteners for aircraft structure.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R2",
+     "type": "Risk management",
+     "text": "Composite structure repairs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R3",
+     "type": "Risk management",
+     "text": "Exposure to materials used in composite repair.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R4",
+     "type": "Risk management",
+     "text": "Storage of composite materials.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R5",
+     "type": "Risk management",
+     "text": "Measuring and mixing of materials associated with composite construction.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R6",
+     "type": "Risk management",
+     "text": "Use of materials that are not part of an approved repair system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.R7",
+     "type": "Risk management",
+     "text": "Material shelf-life.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S1",
+     "type": "Skill",
+     "text": "Identify appropriate fasteners on composite structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S2",
+     "type": "Skill",
+     "text": "Inspect and repair fiberglass.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S3",
+     "type": "Skill",
+     "text": "Inspect composite, plastic, or glass-laminated structures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S4",
+     "type": "Skill",
+     "text": "Clean and inspect acrylic type windshields.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S5",
+     "type": "Skill",
+     "text": "Locate and explain procedures for a temporary repair to a side window.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S6",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for tying a modified seine knot.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S7",
+     "type": "Skill",
+     "text": "Prepare composite surface for painting.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S8",
+     "type": "Skill",
+     "text": "Perform a tap test on composite material.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S9",
+     "type": "Skill",
+     "text": "Locate and explain repair standard dimensions.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S10",
+     "type": "Skill",
+     "text": "Locate and explain repair procedures for elongated bolt holes.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S11",
+     "type": "Skill",
+     "text": "Determine extent of damage and decide if nonmetallic structure is repairable.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.B.S12",
+     "type": "Skill",
+     "text": "Perform lay up for a repair to a composite panel, including preparation for vacuum bagging, using a manufacturer\u2019s repair manual.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "C",
+   "title": "Flight Controls",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft flight controls.",
+   "elements": [
+    {
+     "code": "AM.II.C.K1",
+     "type": "Knowledge",
+     "text": "Control cables.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K2",
+     "type": "Knowledge",
+     "text": "Control cable maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K3",
+     "type": "Knowledge",
+     "text": "Cable connectors.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K4",
+     "type": "Knowledge",
+     "text": "Cable guides.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K5",
+     "type": "Knowledge",
+     "text": "Control stops.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K6",
+     "type": "Knowledge",
+     "text": "Push-pull tubes.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K7",
+     "type": "Knowledge",
+     "text": "Torque tubes.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K8",
+     "type": "Knowledge",
+     "text": "Bellcranks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K9",
+     "type": "Knowledge",
+     "text": "Flutter and flight control balance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K10",
+     "type": "Knowledge",
+     "text": "Rigging of aircraft flight controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K11",
+     "type": "Knowledge",
+     "text": "Aircraft flight controls and stabilizer systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K12",
+     "type": "Knowledge",
+     "text": "Other aerodynamic wing features.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.K13",
+     "type": "Knowledge",
+     "text": "Secondary and auxiliary control surfaces.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.R1",
+     "type": "Risk management",
+     "text": "Use of and interpretation of a cable tension chart.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.R2",
+     "type": "Risk management",
+     "text": "Rigging aircraft flight controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.R3",
+     "type": "Risk management",
+     "text": "Selection and use of lifting equipment used to move aircraft components into place for assembly.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.R4",
+     "type": "Risk management",
+     "text": "Maintaining a calibration schedule for cable tension meters and other rigging equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.R5",
+     "type": "Risk management",
+     "text": "Use and interpretation of cable tensiometers.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S1",
+     "type": "Skill",
+     "text": "Identify fixed-wing aircraft rigging adjustment locations.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S2",
+     "type": "Skill",
+     "text": "Identify control surfaces that provide movement about an aircraft's axes.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S3",
+     "type": "Skill",
+     "text": "Inspect a primary and secondary flight control surface.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S4",
+     "type": "Skill",
+     "text": "Remove and reinstall a primary flight control surface.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S5",
+     "type": "Skill",
+     "text": "Inspect primary control cables.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S6",
+     "type": "Skill",
+     "text": "Adjust and secure a primary flight control cable.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S7",
+     "type": "Skill",
+     "text": "Adjust push-pull flight control systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S8",
+     "type": "Skill",
+     "text": "Check the balance of a flight control surface.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S9",
+     "type": "Skill",
+     "text": "Determine allowable axial play limits for a flight control bearing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S10",
+     "type": "Skill",
+     "text": "Inspect a trim tab for freeplay, travel, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S11",
+     "type": "Skill",
+     "text": "Balance a control surface.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S12",
+     "type": "Skill",
+     "text": "Fabricate a primary flight control cable.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.C.S13",
+     "type": "Skill",
+     "text": "Locate aircraft flight control travel limits.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "D",
+   "title": "Airframe Inspection",
+   "objective": "The following knowledge, risk management, and skill elements are required for airframe inspections.",
+   "elements": [
+    {
+     "code": "AM.II.D.K1",
+     "type": "Knowledge",
+     "text": "Inspection requirements under 14 CFR part 91.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K2",
+     "type": "Knowledge",
+     "text": "Maintenance recordkeeping requirements under 14 CFR part 43.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K3",
+     "type": "Knowledge",
+     "text": "Requirements for complying with ADs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K4",
+     "type": "Knowledge",
+     "text": "Identification of life-limited parts and their replacement interval.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K5",
+     "type": "Knowledge",
+     "text": "Special inspections.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K6",
+     "type": "Knowledge",
+     "text": "Use of FAA-approved data.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K7",
+     "type": "Knowledge",
+     "text": "Compliance with service letters, service bulletins, instructions for continued airworthiness, or ADs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K8",
+     "type": "Knowledge",
+     "text": "CFRs applicable to inspection and airworthiness.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.K9",
+     "type": "Knowledge",
+     "text": "Corrosion types and identification.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.R1",
+     "type": "Risk management",
+     "text": "Interpretation of inspection instructions, which can lead to over or under maintenance being performed.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.R2",
+     "type": "Risk management",
+     "text": "Visual inspection and where to apply it.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.R3",
+     "type": "Risk management",
+     "text": "Performing radiographic inspections.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.R4",
+     "type": "Risk management",
+     "text": "Selection and use of checklists and other maintenance publications.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.R5",
+     "type": "Risk management",
+     "text": "Maintenance record documentation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S1",
+     "type": "Skill",
+     "text": "Perform an airframe inspection, including a records check.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S2",
+     "type": "Skill",
+     "text": "Perform a portion of a 100-hour inspection in accordance with 14 CFR part 43.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S3",
+     "type": "Skill",
+     "text": "Enter results of a 100-hour inspection in a maintenance record.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S4",
+     "type": "Skill",
+     "text": "Determine compliance with a specific AD.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S5",
+     "type": "Skill",
+     "text": "Provide a checklist for conducting a 100-hour inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S6",
+     "type": "Skill",
+     "text": "Determine if any additional inspections are required during a particular 100-hour inspection; (i.e., 300-hour filter replacement).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.D.S7",
+     "type": "Skill",
+     "text": "Inspect seat and seatbelt, including TSO markings.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "E",
+   "title": "Landing Gear Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft landing gear systems.",
+   "elements": [
+    {
+     "code": "AM.II.E.K1",
+     "type": "Knowledge",
+     "text": "Fixed and retractable landing gear systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K2",
+     "type": "Knowledge",
+     "text": "Fixed and retractable landing gear components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K3",
+     "type": "Knowledge",
+     "text": "Landing gear strut servicing/lubrication.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K4",
+     "type": "Knowledge",
+     "text": "Inspection of bungee and spring steel landing gear systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K5",
+     "type": "Knowledge",
+     "text": "Steering systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K6",
+     "type": "Knowledge",
+     "text": "Landing gear position and warning system inspection, check, and servicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K7",
+     "type": "Knowledge",
+     "text": "Brake assembly servicing and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K8",
+     "type": "Knowledge",
+     "text": "Anti-skid system components and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K9",
+     "type": "Knowledge",
+     "text": "Wheel, brake, and tire construction.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K10",
+     "type": "Knowledge",
+     "text": "Tire storage, care, and servicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K11",
+     "type": "Knowledge",
+     "text": "Landing gear and tire and wheel safety and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K12",
+     "type": "Knowledge",
+     "text": "Brake actuating systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.K13",
+     "type": "Knowledge",
+     "text": "Alternative landing gear systems (e.g., skis, floats).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R1",
+     "type": "Risk management",
+     "text": "Landing gear and tire and wheel practices/precautions.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R2",
+     "type": "Risk management",
+     "text": "Use of aircraft jacks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R3",
+     "type": "Risk management",
+     "text": "High pressure fluids and gases.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R4",
+     "type": "Risk management",
+     "text": "Storage and handling of hydraulic fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R5",
+     "type": "Risk management",
+     "text": "High pressure strut or system disassembly.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.R6",
+     "type": "Risk management",
+     "text": "Operation of retractable landing gear systems around personnel.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S1",
+     "type": "Skill",
+     "text": "Inspect and service landing gear.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S2",
+     "type": "Skill",
+     "text": "Inspect, check, and service an anti-skid system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S3",
+     "type": "Skill",
+     "text": "Locate and explain procedures for checking operation of an anti-skid warning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S4",
+     "type": "Skill",
+     "text": "Locate and explain troubleshooting procedures for an anti-skid system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S5",
+     "type": "Skill",
+     "text": "Jack aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S6",
+     "type": "Skill",
+     "text": "Troubleshoot a landing gear retraction check.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S7",
+     "type": "Skill",
+     "text": "Inspect wheels, brakes, bearings, and tires.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S8",
+     "type": "Skill",
+     "text": "Remove and replace brake lining(s).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S9",
+     "type": "Skill",
+     "text": "Service landing gear air/oil shock strut.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S10",
+     "type": "Skill",
+     "text": "Bleed air from a hydraulic brake system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S11",
+     "type": "Skill",
+     "text": "Troubleshoot hydraulic brake systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S12",
+     "type": "Skill",
+     "text": "Remove, inspect, and install a wheel brake assembly.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S13",
+     "type": "Skill",
+     "text": "Inspect a tire for defects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S14",
+     "type": "Skill",
+     "text": "Locate tire storage practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S15",
+     "type": "Skill",
+     "text": "Replace air/oil shock strut air valve.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S16",
+     "type": "Skill",
+     "text": "Troubleshoot an air/oil shock strut.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S17",
+     "type": "Skill",
+     "text": "Service a nose-wheel shimmy damper.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S18",
+     "type": "Skill",
+     "text": "Inspect nose-wheel steering system for proper adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S19",
+     "type": "Skill",
+     "text": "Locate and explain the process for checking landing gear alignment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S20",
+     "type": "Skill",
+     "text": "Replace master brake cylinder packing seals.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S21",
+     "type": "Skill",
+     "text": "Troubleshoot aircraft steering system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S22",
+     "type": "Skill",
+     "text": "Identify landing gear position and warning system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S23",
+     "type": "Skill",
+     "text": "Troubleshoot landing gear position and warning systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S24",
+     "type": "Skill",
+     "text": "Inspect and repair landing gear position indicating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S25",
+     "type": "Skill",
+     "text": "Adjust the operation of a landing gear warning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S26",
+     "type": "Skill",
+     "text": "Remove, install, and adjust a landing gear down-lock switch.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S27",
+     "type": "Skill",
+     "text": "Inspect a brake for serviceability.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S28",
+     "type": "Skill",
+     "text": "Troubleshoot nose-wheel shimmy.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.E.S29",
+     "type": "Skill",
+     "text": "Inspect tube landing gear for damage.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "F",
+   "title": "Hydraulic and Pneumatic Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft hydraulic and pneumatic systems.",
+   "elements": [
+    {
+     "code": "AM.II.F.K1",
+     "type": "Knowledge",
+     "text": "Hydraulic system components and fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K2",
+     "type": "Knowledge",
+     "text": "Hydraulic system operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K3",
+     "type": "Knowledge",
+     "text": "Hydraulic system servicing requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K4",
+     "type": "Knowledge",
+     "text": "Hydraulic system inspection, check, servicing, and troubleshooting.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K5",
+     "type": "Knowledge",
+     "text": "Pneumatic system types and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K6",
+     "type": "Knowledge",
+     "text": "Pneumatic system servicing requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K7",
+     "type": "Knowledge",
+     "text": "Servicing, function, and operation of accumulators.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K8",
+     "type": "Knowledge",
+     "text": "Types of hydraulic/pneumatic seals and fluid/seal compatibility.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K9",
+     "type": "Knowledge",
+     "text": "Hoses, lines, and fittings.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K10",
+     "type": "Knowledge",
+     "text": "Pressure regulators, restrictors, and valves.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.K11",
+     "type": "Knowledge",
+     "text": "Filter maintenance procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.R1",
+     "type": "Risk management",
+     "text": "Relieving system pressure prior to system servicing or disassembly.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.R2",
+     "type": "Risk management",
+     "text": "High pressure gases and fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.R3",
+     "type": "Risk management",
+     "text": "Storage and handling of hydraulic fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.R4",
+     "type": "Risk management",
+     "text": "Cross-contamination of hydraulic fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.R5",
+     "type": "Risk management",
+     "text": "Compatibility between hydraulic seals and hydraulic fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S1",
+     "type": "Skill",
+     "text": "Identify different types of hydraulic fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S2",
+     "type": "Skill",
+     "text": "Identify different packing seals.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S3",
+     "type": "Skill",
+     "text": "Install seals and backup rings in a hydraulic component.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S4",
+     "type": "Skill",
+     "text": "Remove and install a selector valve.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S5",
+     "type": "Skill",
+     "text": "Check a pressure regulator and adjust as necessary.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S6",
+     "type": "Skill",
+     "text": "Remove, clean, inspect, and install a hydraulic system filter.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S7",
+     "type": "Skill",
+     "text": "Service a hydraulic system accumulator.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S8",
+     "type": "Skill",
+     "text": "Service a hydraulic system reservoir.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S9",
+     "type": "Skill",
+     "text": "Remove, install, and perform an operational check of a hydraulic pump.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S10",
+     "type": "Skill",
+     "text": "Locate procedures for checking pneumatic/bleed air overheat warning systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S11",
+     "type": "Skill",
+     "text": "Purge air from a hydraulic system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S12",
+     "type": "Skill",
+     "text": "Remove and install a system pressure relief valve.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S13",
+     "type": "Skill",
+     "text": "Inspect a hydraulic or pneumatic system for leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S14",
+     "type": "Skill",
+     "text": "Troubleshoot a hydraulic or pneumatic system for leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S15",
+     "type": "Skill",
+     "text": "Locate and explain hydraulic fluid servicing instructions and identify/select fluid for a given aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.F.S16",
+     "type": "Skill",
+     "text": "Locate installation procedures for a seal, backup ring, or gasket.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "G",
+   "title": "Environmental Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft environmental systems.",
+   "elements": [
+    {
+     "code": "AM.II.G.K1",
+     "type": "Knowledge",
+     "text": "Pressurization systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K2",
+     "type": "Knowledge",
+     "text": "Bleed air heating.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K3",
+     "type": "Knowledge",
+     "text": "Aircraft instrument cooling.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K4",
+     "type": "Knowledge",
+     "text": "Exhaust heat exchanger and system component(s) function, operation, and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K5",
+     "type": "Knowledge",
+     "text": "Combustion heater and system component(s) function, operation, and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K6",
+     "type": "Knowledge",
+     "text": "Vapor-cycle system and system component(s) operation, servicing, and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K7",
+     "type": "Knowledge",
+     "text": "Air-cycle system and system component(s) operation and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K8",
+     "type": "Knowledge",
+     "text": "Cabin pressurization and system component(s) operation and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K9",
+     "type": "Knowledge",
+     "text": "Types of oxygen systems and oxygen system component(s) operation (e.g., chemical generator, pressure cylinder).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.K10",
+     "type": "Knowledge",
+     "text": "Oxygen system maintenance and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R1",
+     "type": "Risk management",
+     "text": "Oxygen system maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R2",
+     "type": "Risk management",
+     "text": "Recovery of vapor-cycle refrigerant.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R3",
+     "type": "Risk management",
+     "text": "Handling or performing maintenance on, chemical oxygen generating systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R4",
+     "type": "Risk management",
+     "text": "Storage, handling, and use of compressed gas cylinder and high pressure systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R5",
+     "type": "Risk management",
+     "text": "Manufacturer's recommended servicing procedures, including refrigerant types.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.R6",
+     "type": "Risk management",
+     "text": "Maintenance of combustion heaters.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S1",
+     "type": "Skill",
+     "text": "Inspect an oxygen system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S2",
+     "type": "Skill",
+     "text": "Purge an oxygen system prior to servicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S3",
+     "type": "Skill",
+     "text": "Service an oxygen system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S4",
+     "type": "Skill",
+     "text": "Clean and inspect a pilot emergency oxygen mask and supply hoses.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S5",
+     "type": "Skill",
+     "text": "Inspect an oxygen system pressure regulator.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S6",
+     "type": "Skill",
+     "text": "Inspect an oxygen system cylinder for serviceability.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S7",
+     "type": "Skill",
+     "text": "Inspect a chemical oxygen generator for serviceability and safe handling.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S8",
+     "type": "Skill",
+     "text": "Locate the procedures to troubleshoot a combustion heater.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S9",
+     "type": "Skill",
+     "text": "Locate the procedures for servicing a refrigerant (vapor-cycle) system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S10",
+     "type": "Skill",
+     "text": "Inspect a combustion heater fuel system for leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S11",
+     "type": "Skill",
+     "text": "Locate the troubleshooting procedures for an air-cycle system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S12",
+     "type": "Skill",
+     "text": "Troubleshoot an air-cycle air conditioning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S13",
+     "type": "Skill",
+     "text": "Inspect a cabin heater system equipped with an exhaust heat exchanger for cracks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S14",
+     "type": "Skill",
+     "text": "Clean and inspect an outflow valve for a pressurization system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.G.S15",
+     "type": "Skill",
+     "text": "Locate troubleshooting procedures for a pressurization system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "H",
+   "title": "Aircraft Instrument Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft instrument systems.",
+   "elements": [
+    {
+     "code": "AM.II.H.K1",
+     "type": "Knowledge",
+     "text": "Annunciator indicating systems and the meaning of warning, caution, and advisory lights.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K2",
+     "type": "Knowledge",
+     "text": "Magnetic compass inspection and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K3",
+     "type": "Knowledge",
+     "text": "Magnetic compass swinging procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K4",
+     "type": "Knowledge",
+     "text": "Pressure indicating instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K5",
+     "type": "Knowledge",
+     "text": "Temperature indicating instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K6",
+     "type": "Knowledge",
+     "text": "Position indication sensors and instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K7",
+     "type": "Knowledge",
+     "text": "Gyroscopic instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K8",
+     "type": "Knowledge",
+     "text": "Direction indicating instruments.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K9",
+     "type": "Knowledge",
+     "text": "Instrument vacuum and pneumatic systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K10",
+     "type": "Knowledge",
+     "text": "Pitot-static system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K11",
+     "type": "Knowledge",
+     "text": "Fuel quantity indicating systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K12",
+     "type": "Knowledge",
+     "text": "Instrument range markings.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K13",
+     "type": "Knowledge",
+     "text": "Electronic displays.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K14",
+     "type": "Knowledge",
+     "text": "Electrostatic sensitive devices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K15",
+     "type": "Knowledge",
+     "text": "Built-in test equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K16",
+     "type": "Knowledge",
+     "text": "Electronic flight instrument system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K17",
+     "type": "Knowledge",
+     "text": "Engine indication and crew alerting system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K18",
+     "type": "Knowledge",
+     "text": "Head-up displays (HUDs).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K19",
+     "type": "Knowledge",
+     "text": "14 CFR parts 43 and 91 requirements for static system leak checks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K20",
+     "type": "Knowledge",
+     "text": "Instrument limitations, conditions, and characteristics.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K21",
+     "type": "Knowledge",
+     "text": "Angle of attack and stall warning systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K22",
+     "type": "Knowledge",
+     "text": "Takeoff and landing gear configuration warning systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K23",
+     "type": "Knowledge",
+     "text": "Aircraft bonding and protection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.K24",
+     "type": "Knowledge",
+     "text": "Instrument or instrument panel removal and installation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.R1",
+     "type": "Risk management",
+     "text": "Use of pressurized air and water during maintenance or cleaning of aircraft instrument systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.R2",
+     "type": "Risk management",
+     "text": "Actions in response to a reported intermittent warning or caution annunciator light illumination.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.R3",
+     "type": "Risk management",
+     "text": "Performing maintenance on equipment identified as electrostatic-sensitive.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.R4",
+     "type": "Risk management",
+     "text": "Handling of mechanical gyros or instruments containing mechanical gyros.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.R5",
+     "type": "Risk management",
+     "text": "Performing a pitot/static system test.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S1",
+     "type": "Skill",
+     "text": "Perform a static system leak test.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S2",
+     "type": "Skill",
+     "text": "Remove and install an instrument.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S3",
+     "type": "Skill",
+     "text": "Install range marks on an instrument glass.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S4",
+     "type": "Skill",
+     "text": "Determine barometric pressure using an altimeter.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S5",
+     "type": "Skill",
+     "text": "Check for proper range markings on an instrument.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S6",
+     "type": "Skill",
+     "text": "Inspect a magnetic compass.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S7",
+     "type": "Skill",
+     "text": "Locate the procedures for troubleshooting a vacuum-operated instrument system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S8",
+     "type": "Skill",
+     "text": "Select proper altimeter for installation on a given aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S9",
+     "type": "Skill",
+     "text": "Identify exhaust gas temperature system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S10",
+     "type": "Skill",
+     "text": "Inspect a vacuum system filter for serviceability.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S11",
+     "type": "Skill",
+     "text": "Adjust gyro/instrument air pressure/vacuum.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S12",
+     "type": "Skill",
+     "text": "Inspect an aircraft's alternate air (static) source.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S13",
+     "type": "Skill",
+     "text": "Locate and explain the adjustment procedures for a stall warning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.H.S14",
+     "type": "Skill",
+     "text": "Inspect outside air temperature gauge for condition and operation.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "I",
+   "title": "Communication and Navigation Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft communication and navigation systems.",
+   "elements": [
+    {
+     "code": "AM.II.I.K1",
+     "type": "Knowledge",
+     "text": "Radio operating principles.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K2",
+     "type": "Knowledge",
+     "text": "Radio components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K3",
+     "type": "Knowledge",
+     "text": "Antenna, static discharge wicks, and avionics identification, inspection, and mounting requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K4",
+     "type": "Knowledge",
+     "text": "Interphone and intercom systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K5",
+     "type": "Knowledge",
+     "text": "Very high frequency (VHF), high frequency (HF), and SATCOM systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K6",
+     "type": "Knowledge",
+     "text": "Aircraft Communication Addressing and Reporting System (ACARS) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K7",
+     "type": "Knowledge",
+     "text": "Emergency locator transmitter (ELT).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K8",
+     "type": "Knowledge",
+     "text": "Automatic direction finder (ADF).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K9",
+     "type": "Knowledge",
+     "text": "VHF omnidirectional range (VOR) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K10",
+     "type": "Knowledge",
+     "text": "Distance measuring equipment (DME) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K11",
+     "type": "Knowledge",
+     "text": "Instrument landing system (ILS) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K12",
+     "type": "Knowledge",
+     "text": "Global positioning system (GPS) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K13",
+     "type": "Knowledge",
+     "text": "Traffic collision avoidance system (TCAS), theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K14",
+     "type": "Knowledge",
+     "text": "Weather radar.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K15",
+     "type": "Knowledge",
+     "text": "Ground proximity warning system (GPWS) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K16",
+     "type": "Knowledge",
+     "text": "Autopilot theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K17",
+     "type": "Knowledge",
+     "text": "Auto-throttle theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K18",
+     "type": "Knowledge",
+     "text": "Stability augmentation systems (SAS) (Rotorcraft).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K19",
+     "type": "Knowledge",
+     "text": "Radio altimeter (RA) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K20",
+     "type": "Knowledge",
+     "text": "Automatic Dependent Surveillance-Broadcast (ADS-B) theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.K21",
+     "type": "Knowledge",
+     "text": "Transponder/encoder system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R1",
+     "type": "Risk management",
+     "text": "ELT testing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R2",
+     "type": "Risk management",
+     "text": "Performing maintenance on high power/high frequency systems (e.g., weather radar and SATCOM).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R3",
+     "type": "Risk management",
+     "text": "Wire harness routing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R4",
+     "type": "Risk management",
+     "text": "Mounting antennas.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R5",
+     "type": "Risk management",
+     "text": "Electro-static discharge.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.R6",
+     "type": "Risk management",
+     "text": "Working around live electrical systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S1",
+     "type": "Skill",
+     "text": "Make a list of required placards for communication and navigation avionic equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S2",
+     "type": "Skill",
+     "text": "Locate and explain autopilot inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S3",
+     "type": "Skill",
+     "text": "List autopilot major components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S4",
+     "type": "Skill",
+     "text": "Locate and identify navigation and communication antennas.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S5",
+     "type": "Skill",
+     "text": "Check VHF communications for operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S6",
+     "type": "Skill",
+     "text": "Inspect a coaxial cable installation for security.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S7",
+     "type": "Skill",
+     "text": "Check an emergency locator transmitter for operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S8",
+     "type": "Skill",
+     "text": "Inspect ELT batteries for expiration date and locate proper testing procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S9",
+     "type": "Skill",
+     "text": "Inspect electronic equipment mounting base for security and condition.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S10",
+     "type": "Skill",
+     "text": "Inspect electronic equipment shock mount bonding jumpers for resistance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S11",
+     "type": "Skill",
+     "text": "Inspect static discharge wicks for security and resistance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S12",
+     "type": "Skill",
+     "text": "Inspect a radio installation for security.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.I.S13",
+     "type": "Skill",
+     "text": "Locate and explain the installation procedures for antennas, including mounting and coaxial connections.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "J",
+   "title": "Aircraft Fuel Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft fuel systems.",
+   "elements": [
+    {
+     "code": "AM.II.J.K1",
+     "type": "Knowledge",
+     "text": "Fuel system types.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K2",
+     "type": "Knowledge",
+     "text": "Fuel system components, including filters and selector valves.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K3",
+     "type": "Knowledge",
+     "text": "Aircraft fuel tanks/cells",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K4",
+     "type": "Knowledge",
+     "text": "Fuel flow.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K5",
+     "type": "Knowledge",
+     "text": "Fuel transfer, fueling, and defueling.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K6",
+     "type": "Knowledge",
+     "text": "Fuel jettisoning/dump systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K7",
+     "type": "Knowledge",
+     "text": "Characteristics of fuel types.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K8",
+     "type": "Knowledge",
+     "text": "Fuel system maintenance and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.K9",
+     "type": "Knowledge",
+     "text": "Fuel quantity indication.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.R1",
+     "type": "Risk management",
+     "text": "Fuel system maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.R2",
+     "type": "Risk management",
+     "text": "Fuel system contamination.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.R3",
+     "type": "Risk management",
+     "text": "Fuel spills.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.R4",
+     "type": "Risk management",
+     "text": "Fuel system maintenance requiring fuel tank entry.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.R5",
+     "type": "Risk management",
+     "text": "Defueling aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S1",
+     "type": "Skill",
+     "text": "Inspect, check, troubleshoot, or repair a fuel system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S2",
+     "type": "Skill",
+     "text": "Inspect a metal, bladder, or integral fuel tank.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S3",
+     "type": "Skill",
+     "text": "Troubleshoot and repair aircraft fuel system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S4",
+     "type": "Skill",
+     "text": "Inspect a fuel selector valve.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S5",
+     "type": "Skill",
+     "text": "Inspect and check manually-operated fuel valves for proper operation and leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S6",
+     "type": "Skill",
+     "text": "Troubleshoot a fuel valve problem.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S7",
+     "type": "Skill",
+     "text": "Drain fuel system sump(s).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S8",
+     "type": "Skill",
+     "text": "Service a fuel system strainer.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S9",
+     "type": "Skill",
+     "text": "Inspect a fuel quantity indicating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S10",
+     "type": "Skill",
+     "text": "Locate fuel system operating instructions.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S11",
+     "type": "Skill",
+     "text": "Locate fuel system inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S12",
+     "type": "Skill",
+     "text": "Locate fuel system crossfeed procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S13",
+     "type": "Skill",
+     "text": "Locate fuel system required placards.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S14",
+     "type": "Skill",
+     "text": "Locate fuel system defueling procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S15",
+     "type": "Skill",
+     "text": "Troubleshoot fuel pressure warning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S16",
+     "type": "Skill",
+     "text": "Locate troubleshooting procedures for fuel temperature systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S17",
+     "type": "Skill",
+     "text": "Remove and install a fuel quantity transmitter.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.J.S18",
+     "type": "Skill",
+     "text": "Troubleshoot fuel quantity indicating system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "K",
+   "title": "Aircraft Electrical Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft electrical systems.",
+   "elements": [
+    {
+     "code": "AM.II.K.K1",
+     "type": "Knowledge",
+     "text": "Generators, DC generation systems, and DC power distribution systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K2",
+     "type": "Knowledge",
+     "text": "Alternators, AC generation systems, and AC power distribution systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K3",
+     "type": "Knowledge",
+     "text": "Starter generators.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K4",
+     "type": "Knowledge",
+     "text": "constant speed drive (CSD) and integrated drive generator (IDG) systems and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K5",
+     "type": "Knowledge",
+     "text": "Voltage regulators and over-volt and overcurrent protection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K6",
+     "type": "Knowledge",
+     "text": "Inverter systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K7",
+     "type": "Knowledge",
+     "text": "Aircraft wiring sizes, types, selection, installation and circuit protection devices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K8",
+     "type": "Knowledge",
+     "text": "Derating factors in switch selection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K9",
+     "type": "Knowledge",
+     "text": "Aircraft wiring shielding.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K10",
+     "type": "Knowledge",
+     "text": "Aircraft lightning protection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K11",
+     "type": "Knowledge",
+     "text": "Instrument or instrument panel removal and installation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K12",
+     "type": "Knowledge",
+     "text": "Aircraft lighting systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K13",
+     "type": "Knowledge",
+     "text": "Electrical system troubleshooting.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K14",
+     "type": "Knowledge",
+     "text": "Soldering preparation, types of solder, and flux usage.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K15",
+     "type": "Knowledge",
+     "text": "Aircraft electrical connectors, splices, terminals, and switches.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K16",
+     "type": "Knowledge",
+     "text": "Electrical system measurement, adjustment, and testing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.K17",
+     "type": "Knowledge",
+     "text": "Aircraft battery troubleshooting and maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R1",
+     "type": "Risk management",
+     "text": "Testing/troubleshooting electrical systems or components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R2",
+     "type": "Risk management",
+     "text": "Connecting or disconnecting external power.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R3",
+     "type": "Risk management",
+     "text": "Maintenance on energized circuits/systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R4",
+     "type": "Risk management",
+     "text": "Maintenance in areas containing aircraft wiring.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R5",
+     "type": "Risk management",
+     "text": "Routing and securing wires and wire bundles.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R6",
+     "type": "Risk management",
+     "text": "Selecting the size of wire in an electrical circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R7",
+     "type": "Risk management",
+     "text": "Selection or installation of wire terminals.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R8",
+     "type": "Risk management",
+     "text": "Effects of soldering.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.R9",
+     "type": "Risk management",
+     "text": "Soldering practices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S1",
+     "type": "Skill",
+     "text": "Inspect aircraft wiring to verify installation and routing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S2",
+     "type": "Skill",
+     "text": "Perform wire terminating and splicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S3",
+     "type": "Skill",
+     "text": "Assemble an aircraft electrical connector.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S4",
+     "type": "Skill",
+     "text": "Use a wiring circuit diagram to identify components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S5",
+     "type": "Skill",
+     "text": "Solder aircraft wiring.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S6",
+     "type": "Skill",
+     "text": "Troubleshoot an airframe electrical circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S7",
+     "type": "Skill",
+     "text": "Install airframe electrical wiring, switches, or protective devices.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S8",
+     "type": "Skill",
+     "text": "Secure wire bundles.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S9",
+     "type": "Skill",
+     "text": "Determine an electrical load in a given aircraft system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S10",
+     "type": "Skill",
+     "text": "Install bonding jumpers.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S11",
+     "type": "Skill",
+     "text": "Check output voltage of a DC generator.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S12",
+     "type": "Skill",
+     "text": "Check the resistance of an electrical system component.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S13",
+     "type": "Skill",
+     "text": "Inspect generator brush serviceability and brush spring tension.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S14",
+     "type": "Skill",
+     "text": "Inspect and check anti-collision, position, and landing lights for proper operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S15",
+     "type": "Skill",
+     "text": "Inspect components in an electrical system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S16",
+     "type": "Skill",
+     "text": "Troubleshoot a DC electrical system supplied by an AC electrical system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S17",
+     "type": "Skill",
+     "text": "Identify components in an electrical schematic where AC is rectified to a DC voltage.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S18",
+     "type": "Skill",
+     "text": "Perform a continuity test to verify the condition of a conductor.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S19",
+     "type": "Skill",
+     "text": "Perform a test on a conductor for a short to ground.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.K.S20",
+     "type": "Skill",
+     "text": "Perform a test on a conductor for a short to other conductors.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "L",
+   "title": "Ice and Rain Control Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft ice and rain control systems.",
+   "elements": [
+    {
+     "code": "AM.II.L.K1",
+     "type": "Knowledge",
+     "text": "Aircraft icing causes/effects.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K2",
+     "type": "Knowledge",
+     "text": "Ice detection systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K3",
+     "type": "Knowledge",
+     "text": "Aircraft and powerplant anti-ice systems and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K4",
+     "type": "Knowledge",
+     "text": "De-ice systems and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K5",
+     "type": "Knowledge",
+     "text": "Wiper blade, chemical, and pneumatic bleed air rain control systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K6",
+     "type": "Knowledge",
+     "text": "Anti-icing and de-icing system maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.K7",
+     "type": "Knowledge",
+     "text": "Environmental conditions that degrade vision.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.R1",
+     "type": "Risk management",
+     "text": "System testing or maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.R2",
+     "type": "Risk management",
+     "text": "Storage and handling of deicing fluids.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.R3",
+     "type": "Risk management",
+     "text": "Selection and use of cleaning materials for heated windshields.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S1",
+     "type": "Skill",
+     "text": "Inspect and operationally check pitot-static anti-ice system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S2",
+     "type": "Skill",
+     "text": "Inspect and operationally check deicer boot.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S3",
+     "type": "Skill",
+     "text": "Clean a pneumatic deicer boot.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S4",
+     "type": "Skill",
+     "text": "Troubleshoot an electrically-heated pitot system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S5",
+     "type": "Skill",
+     "text": "Inspect thermal anti-ice systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S6",
+     "type": "Skill",
+     "text": "Inspect and operationally check an electrically-heated windshield.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S7",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for inspecting an electrically-operated windshield wiper system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S8",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for replacing blades on a windshield wiper system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.L.S9",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for inspecting a pneumatic rain removal system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "M",
+   "title": "Airframe Fire Protection Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for airframe fire protection systems.",
+   "elements": [
+    {
+     "code": "AM.II.M.K1",
+     "type": "Knowledge",
+     "text": "Types of fires and aircraft fire zones.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K2",
+     "type": "Knowledge",
+     "text": "Overheat and fire detection and warning systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K3",
+     "type": "Knowledge",
+     "text": "Overheat and fire detection system maintenance and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K4",
+     "type": "Knowledge",
+     "text": "Smoke and carbon monoxide detection systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K5",
+     "type": "Knowledge",
+     "text": "Fire extinguishing agents.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K6",
+     "type": "Knowledge",
+     "text": "Types of fire extinguishing systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.K7",
+     "type": "Knowledge",
+     "text": "Fire extinguishing system maintenance and inspection requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.R1",
+     "type": "Risk management",
+     "text": "Maintenance on circuits associated with fire bottle squibs.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.R2",
+     "type": "Risk management",
+     "text": "Use of PPEs when working on or testing fire extinguishing systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.R3",
+     "type": "Risk management",
+     "text": "Fire extinguishing agents.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S1",
+     "type": "Skill",
+     "text": "Troubleshoot an aircraft fire detection or extinguishing system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S2",
+     "type": "Skill",
+     "text": "Determine proper container pressure for an installed fire extinguisher system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S3",
+     "type": "Skill",
+     "text": "Identify maintenance procedures for fire detection and extinguishing system(s) and system component(s).",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S4",
+     "type": "Skill",
+     "text": "Inspect a smoke and toxic gas detection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S5",
+     "type": "Skill",
+     "text": "Inspect a carbon monoxide detector.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S6",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for checking a smoke detection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S7",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for inspecting an overheat detection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S8",
+     "type": "Skill",
+     "text": "Inspect fire protection system cylinders and check for hydrostatic test date.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S9",
+     "type": "Skill",
+     "text": "Inspect fire detection/protection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S10",
+     "type": "Skill",
+     "text": "Perform operational check of fire detection/protection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S11",
+     "type": "Skill",
+     "text": "Inspect fire extinguishing agent bottle discharge cartridge.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.M.S12",
+     "type": "Skill",
+     "text": "Inspect a continuous-loop type fire detection system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "N",
+   "title": "Rotorcraft Fundamentals",
+   "objective": "The following knowledge, risk management, and skill elements are required for rotorcraft fundamentals.",
+   "elements": [
+    {
+     "code": "AM.II.N.K1",
+     "type": "Knowledge",
+     "text": "Rotorcraft aerodynamics.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K2",
+     "type": "Knowledge",
+     "text": "Flight controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K3",
+     "type": "Knowledge",
+     "text": "Transmissions.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K4",
+     "type": "Knowledge",
+     "text": "Rigging requirements for rotary wing aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K5",
+     "type": "Knowledge",
+     "text": "Design, type, and operation of rotor systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K6",
+     "type": "Knowledge",
+     "text": "Helicopter skid shoe and tube inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K7",
+     "type": "Knowledge",
+     "text": "Rotor blade functions and construction.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K8",
+     "type": "Knowledge",
+     "text": "Rotor vibrations, track, and balance.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.K9",
+     "type": "Knowledge",
+     "text": "Drive system vibrations and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.R1",
+     "type": "Risk management",
+     "text": "Working around helicopter blades during ground operations.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.R2",
+     "type": "Risk management",
+     "text": "Ground-handling procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.R3",
+     "type": "Risk management",
+     "text": "Ground operations and functional tests.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.R4",
+     "type": "Risk management",
+     "text": "Maintenance and inspection of rotorcraft systems and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.S1",
+     "type": "Skill",
+     "text": "Locate components of a helicopter rotor system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.S2",
+     "type": "Skill",
+     "text": "Locate helicopter rotor blade track and balance procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.S3",
+     "type": "Skill",
+     "text": "Locate and explain procedures needed to rig helicopter controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.N.S4",
+     "type": "Skill",
+     "text": "Locate and explain procedures to track and balance a rotor system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "II",
+   "letter": "O",
+   "title": "Water and Waste Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for water and waste systems.",
+   "elements": [
+    {
+     "code": "AM.II.O.K1",
+     "type": "Knowledge",
+     "text": "Potable water system components and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.O.K2",
+     "type": "Knowledge",
+     "text": "Lavatory waste system components and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.O.K3",
+     "type": "Knowledge",
+     "text": "Inspection and servicing requirements for water and waste systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.O.R1",
+     "type": "Risk management",
+     "text": "Servicing lavatory waste systems, including use of safety equipment.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.O.S1",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for servicing a lavatory waste system.",
+     "parent": null
+    },
+    {
+     "code": "AM.II.O.S2",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for servicing a potable water system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "A",
+   "title": "Reciprocating Engines",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft reciprocating engines.",
+   "elements": [
+    {
+     "code": "AM.III.A.K1",
+     "type": "Knowledge",
+     "text": "Types of reciprocating engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K2",
+     "type": "Knowledge",
+     "text": "Reciprocating engine operating principles/theory of operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K3",
+     "type": "Knowledge",
+     "text": "Internal combustion engine operating principles/theory of operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K4",
+     "type": "Knowledge",
+     "text": "Horizontally-opposed engine construction and internal components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K5",
+     "type": "Knowledge",
+     "text": "Radial engine construction and internal components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K6",
+     "type": "Knowledge",
+     "text": "Storage and preservation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K7",
+     "type": "Knowledge",
+     "text": "Reciprocating engine performance (e.g., PLANK, SFC).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K8",
+     "type": "Knowledge",
+     "text": "Reciprocating engine maintenance and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K9",
+     "type": "Knowledge",
+     "text": "Reciprocating engine ground operations.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.K10",
+     "type": "Knowledge",
+     "text": "Diesel engine operating principles/theory of operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.R1",
+     "type": "Risk management",
+     "text": "Maintenance that requires moving the propeller.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.R2",
+     "type": "Risk management",
+     "text": "Preparation for and ground operation of a reciprocating engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.R3",
+     "type": "Risk management",
+     "text": "Actions in the event of a reciprocating engine fire.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.R4",
+     "type": "Risk management",
+     "text": "Use of other than manufacturer's procedures during maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S1",
+     "type": "Skill",
+     "text": "Perform a cylinder assembly inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S2",
+     "type": "Skill",
+     "text": "Operate and troubleshoot a reciprocating engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S3",
+     "type": "Skill",
+     "text": "Install piston and knuckle/wrist pin(s).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S4",
+     "type": "Skill",
+     "text": "Identify the parts of a cylinder.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S5",
+     "type": "Skill",
+     "text": "Identify the parts of a crankshaft.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S6",
+     "type": "Skill",
+     "text": "Identify and inspect various types of bearings.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S7",
+     "type": "Skill",
+     "text": "Inspect and rig cable and push-pull engine controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S8",
+     "type": "Skill",
+     "text": "Locate top dead-center position of number one cylinder.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.A.S9",
+     "type": "Skill",
+     "text": "Install a cylinder on a horizontally-opposed engine.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "B",
+   "title": "Turbine Engines",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft turbine engines.",
+   "elements": [
+    {
+     "code": "AM.III.B.K1",
+     "type": "Knowledge",
+     "text": "Turbine engine operating principles/theory of operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K2",
+     "type": "Knowledge",
+     "text": "Types of turbine engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K3",
+     "type": "Knowledge",
+     "text": "Turbine engine construction and internal components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K4",
+     "type": "Knowledge",
+     "text": "Turbine engine performance and monitoring.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K5",
+     "type": "Knowledge",
+     "text": "Turbine engine troubleshooting, maintenance, and inspection procedures.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K6",
+     "type": "Knowledge",
+     "text": "Procedures required after the installation of a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K7",
+     "type": "Knowledge",
+     "text": "Causes for turbine engine performance loss.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K8",
+     "type": "Knowledge",
+     "text": "Bleed air systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K9",
+     "type": "Knowledge",
+     "text": "Storage and preservation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K10",
+     "type": "Knowledge",
+     "text": "Auxiliary power unit(s).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.K11",
+     "type": "Knowledge",
+     "text": "Turbine engine adjustment and testing.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.R1",
+     "type": "Risk management",
+     "text": "Operation of a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.R2",
+     "type": "Risk management",
+     "text": "Performing maintenance on a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.R3",
+     "type": "Risk management",
+     "text": "Actions in the event of a turbine engine fire.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.R4",
+     "type": "Risk management",
+     "text": "Foreign object damage.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S1",
+     "type": "Skill",
+     "text": "Identify different turbine compressors.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S2",
+     "type": "Skill",
+     "text": "Identify different types of turbine engine blades.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S3",
+     "type": "Skill",
+     "text": "Identify components of turbine engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S4",
+     "type": "Skill",
+     "text": "Map airflow direction and pressure changes in turbine engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S5",
+     "type": "Skill",
+     "text": "Remove and install a fuel nozzle in a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S6",
+     "type": "Skill",
+     "text": "Inspect a combustion liner.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S7",
+     "type": "Skill",
+     "text": "Locate the procedures for the adjustment of a fuel control unit.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S8",
+     "type": "Skill",
+     "text": "Perform turbine engine inlet guide vane and compressor blade inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S9",
+     "type": "Skill",
+     "text": "Locate the installation or removal procedures for a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S10",
+     "type": "Skill",
+     "text": "Locate and explain the procedure for trimming a turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S11",
+     "type": "Skill",
+     "text": "Identify damaged turbine engine blades.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S12",
+     "type": "Skill",
+     "text": "Identify causes for turbine engine performance loss.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.B.S13",
+     "type": "Skill",
+     "text": "Inspect the first two stages of a turbine fan or compressor for foreign object damage.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "C",
+   "title": "Engine Inspection",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine inspections.",
+   "elements": [
+    {
+     "code": "AM.III.C.K1",
+     "type": "Knowledge",
+     "text": "Inspection requirements under 14 CFR part 43 and 14 CFR part 91.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K2",
+     "type": "Knowledge",
+     "text": "Identification of life-limited parts and their replacement interval.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K3",
+     "type": "Knowledge",
+     "text": "Special inspections.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K4",
+     "type": "Knowledge",
+     "text": "Use of FAA-approved data.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K5",
+     "type": "Knowledge",
+     "text": "Compliance with service letters, service bulletins, instructions for continued airworthiness, ADs, or TCDSs.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K6",
+     "type": "Knowledge",
+     "text": "Maintenance recordkeeping requirements under 14 CFR part 43.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K7",
+     "type": "Knowledge",
+     "text": "Engine component inspection, checking, and servicing.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.K8",
+     "type": "Knowledge",
+     "text": "Engine mounts, mounting hardware, and the inspection and checking of each.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.R1",
+     "type": "Risk management",
+     "text": "A compression test on a reciprocating engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.R2",
+     "type": "Risk management",
+     "text": "Maintenance on an operating reciprocating engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.R3",
+     "type": "Risk management",
+     "text": "Maintenance on an operating turbine engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S1",
+     "type": "Skill",
+     "text": "Perform a compression check on a cylinder.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S2",
+     "type": "Skill",
+     "text": "Evaluate powerplant for compliance with FAA-approved or manufacturer data.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S3",
+     "type": "Skill",
+     "text": "Perform a powerplant records inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S4",
+     "type": "Skill",
+     "text": "Inspect for compliance with applicable ADs.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S5",
+     "type": "Skill",
+     "text": "Determine engine installation eligibility.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S6",
+     "type": "Skill",
+     "text": "Determine compliance with engine specifications, TCDS, or engine listings.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S7",
+     "type": "Skill",
+     "text": "Perform a portion of a required inspection on an engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S8",
+     "type": "Skill",
+     "text": "Check engine controls for proper operation and adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S9",
+     "type": "Skill",
+     "text": "Inspect an engine for leaks after performing maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S10",
+     "type": "Skill",
+     "text": "Inspect an aircraft engine accessory for serviceability.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S11",
+     "type": "Skill",
+     "text": "Inspect engine records for time or cycles on life-limited parts.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S12",
+     "type": "Skill",
+     "text": "Perform an engine start and inspect engine operational parameters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S13",
+     "type": "Skill",
+     "text": "Perform a portion of a 100-hour inspection on an engine in accordance with part 43.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.C.S14",
+     "type": "Skill",
+     "text": "Inspect an engine mount to determine serviceability.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "D",
+   "title": "Engine Instrument Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine instrument systems.",
+   "elements": [
+    {
+     "code": "AM.III.D.K1",
+     "type": "Knowledge",
+     "text": "Fuel flow.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K2",
+     "type": "Knowledge",
+     "text": "Temperature (e.g., exhaust gas, oil, oil cylinder head, turbine inlet).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K3",
+     "type": "Knowledge",
+     "text": "Engine speed indicating systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K4",
+     "type": "Knowledge",
+     "text": "Pressure (e.g., air, fuel, manifold, oil).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K5",
+     "type": "Knowledge",
+     "text": "Annunciator indicating systems (e.g., warning, caution, and advisory lights).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K6",
+     "type": "Knowledge",
+     "text": "Torquemeters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K7",
+     "type": "Knowledge",
+     "text": "Engine pressure ratio (EPR).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K8",
+     "type": "Knowledge",
+     "text": "Engine indicating and crew alerting system (EICAS).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K9",
+     "type": "Knowledge",
+     "text": "Digital engine control module (e.g., full authority digital engine controls (FADEC)).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K10",
+     "type": "Knowledge",
+     "text": "Electronic centralized aircraft monitor (ECAM).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.K11",
+     "type": "Knowledge",
+     "text": "Engine instrument range markings and instrument conditions.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.R1",
+     "type": "Risk management",
+     "text": "Maintenance damage to the instrument or indicating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.R2",
+     "type": "Risk management",
+     "text": "Engine instrument calibration or instrument error.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S1",
+     "type": "Skill",
+     "text": "Troubleshoot an engine oil temperature/pressure instrument system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S2",
+     "type": "Skill",
+     "text": "Troubleshoot a low fuel pressure indicating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S3",
+     "type": "Skill",
+     "text": "Remove, inspect, and install a fuel-flow transmitter.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S4",
+     "type": "Skill",
+     "text": "Remove, inspect, and install fuel-flow gauge.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S5",
+     "type": "Skill",
+     "text": "Identify components of an electric tachometer system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S6",
+     "type": "Skill",
+     "text": "Check fuel-flow transmitter power supply.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S7",
+     "type": "Skill",
+     "text": "Inspect tachometer markings for accuracy.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S8",
+     "type": "Skill",
+     "text": "Perform resistance measurements of thermocouple indication system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S9",
+     "type": "Skill",
+     "text": "Remove, inspect, and install turbine engine exhaust gas temperature (EGT) component.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S10",
+     "type": "Skill",
+     "text": "Locate procedures for troubleshooting a turbine EPR system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S11",
+     "type": "Skill",
+     "text": "Troubleshoot a tachometer system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S12",
+     "type": "Skill",
+     "text": "Replace a cylinder head temperature thermocouple.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S13",
+     "type": "Skill",
+     "text": "Inspect EGT probes.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S14",
+     "type": "Skill",
+     "text": "Locate and inspect engine low fuel pressure warning system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S15",
+     "type": "Skill",
+     "text": "Check aircraft engine manifold pressure gauge for proper operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S16",
+     "type": "Skill",
+     "text": "Inspect a manifold pressure system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S17",
+     "type": "Skill",
+     "text": "Repair a low oil pressure warning system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S18",
+     "type": "Skill",
+     "text": "Troubleshoot an EGT indicating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.D.S19",
+     "type": "Skill",
+     "text": "Inspect an oil temperature probe.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "E",
+   "title": "Engine Fire Protection Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine fire protection systems.",
+   "elements": [
+    {
+     "code": "AM.III.E.K1",
+     "type": "Knowledge",
+     "text": "Types of fires and engine fire zones.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.K2",
+     "type": "Knowledge",
+     "text": "Fire detection warning system operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.K3",
+     "type": "Knowledge",
+     "text": "Fire detection system maintenance and inspection requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.K4",
+     "type": "Knowledge",
+     "text": "Fire extinguishing agents, types of systems, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.K5",
+     "type": "Knowledge",
+     "text": "Fire extinguishing system maintenance and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.R1",
+     "type": "Risk management",
+     "text": "Container discharge cartridges.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.R2",
+     "type": "Risk management",
+     "text": "Extinguishing agents.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.R3",
+     "type": "Risk management",
+     "text": "Maintenance on circuits associated with electrically-activated container discharge cartridges (squibs).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S1",
+     "type": "Skill",
+     "text": "Troubleshoot and repair an engine fire detection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S2",
+     "type": "Skill",
+     "text": "Identify fire detection sensing units.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S3",
+     "type": "Skill",
+     "text": "Inspect fire detection continuous loop system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S4",
+     "type": "Skill",
+     "text": "Inspect fire detection thermal switch or thermocouple system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S5",
+     "type": "Skill",
+     "text": "Locate troubleshooting procedures for a fire detection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S6",
+     "type": "Skill",
+     "text": "Inspect engine fire extinguisher system blowout plugs.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S7",
+     "type": "Skill",
+     "text": "Inspect a turbine engine fire extinguisher container.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S8",
+     "type": "Skill",
+     "text": "Inspect fire extinguisher discharge circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S9",
+     "type": "Skill",
+     "text": "Troubleshoot and repair a fire extinguishing system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S10",
+     "type": "Skill",
+     "text": "Inspect a fire extinguisher container discharge cartridge (squib).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S11",
+     "type": "Skill",
+     "text": "Inspect fire extinguisher container and determine hydrostatic test requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S12",
+     "type": "Skill",
+     "text": "Inspect flame detectors for operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S13",
+     "type": "Skill",
+     "text": "Check operation of fire warning press-to-test and troubleshoot faults.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.E.S14",
+     "type": "Skill",
+     "text": "Identify continuous-loop fire detection system components.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "F",
+   "title": "Engine Electrical Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine electrical systems.",
+   "elements": [
+    {
+     "code": "AM.III.F.K1",
+     "type": "Knowledge",
+     "text": "Generators.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K2",
+     "type": "Knowledge",
+     "text": "Alternators.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K3",
+     "type": "Knowledge",
+     "text": "Starter generators.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K4",
+     "type": "Knowledge",
+     "text": "Voltage regulators and overvoltage and overcurrent protection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K5",
+     "type": "Knowledge",
+     "text": "DC generation systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K6",
+     "type": "Knowledge",
+     "text": "AC generation systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K7",
+     "type": "Knowledge",
+     "text": "The procedure for locating the correct electrical cable/wire size needed to fabricate a cable/wire.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K8",
+     "type": "Knowledge",
+     "text": "The purpose and procedure for paralleling a dual-generator electrical system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K9",
+     "type": "Knowledge",
+     "text": "CSD and IDG systems and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.K10",
+     "type": "Knowledge",
+     "text": "Engine electrical wiring, switches, and protective devices.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.R1",
+     "type": "Risk management",
+     "text": "Polarity when performing electrical system maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.R2",
+     "type": "Risk management",
+     "text": "Actions in response to a warning or caution annunciator light.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.R3",
+     "type": "Risk management",
+     "text": "Maintenance on energized aircraft circuits/systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.R4",
+     "type": "Risk management",
+     "text": "Routing and security of wiring near flammable fluid lines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S1",
+     "type": "Skill",
+     "text": "Inspect engine electrical wiring, switches, and protective devices.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S2",
+     "type": "Skill",
+     "text": "Determine suitability of a replacement component by part number.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S3",
+     "type": "Skill",
+     "text": "Replace an engine-driven generator or alternator.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S4",
+     "type": "Skill",
+     "text": "Inspect an engine-driven generator or alternator in accordance with manufacturer\u2019s instructions.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S5",
+     "type": "Skill",
+     "text": "Troubleshoot an aircraft electrical generating system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S6",
+     "type": "Skill",
+     "text": "Remove and install an engine direct-drive electric starter.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S7",
+     "type": "Skill",
+     "text": "Troubleshoot a direct-drive electric starter system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S8",
+     "type": "Skill",
+     "text": "Inspect an electrical system cable.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S9",
+     "type": "Skill",
+     "text": "Determine wire size for engine electrical system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S10",
+     "type": "Skill",
+     "text": "Repair a broken engine electrical system wire.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S11",
+     "type": "Skill",
+     "text": "Replace a wire bundle lacing.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S12",
+     "type": "Skill",
+     "text": "Troubleshoot an electrical system using a schematic or wiring diagram.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S13",
+     "type": "Skill",
+     "text": "Fabricate a bonding jumper.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S14",
+     "type": "Skill",
+     "text": "Inspect a turbine engine starter generator.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.F.S15",
+     "type": "Skill",
+     "text": "Inspect engine electrical connectors.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "G",
+   "title": "Engine Lubrication Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine lubrication systems.",
+   "elements": [
+    {
+     "code": "AM.III.G.K1",
+     "type": "Knowledge",
+     "text": "Types, grades, and uses of engine oil.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K2",
+     "type": "Knowledge",
+     "text": "Lubrication system operation and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K3",
+     "type": "Knowledge",
+     "text": "Wet-sump system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K4",
+     "type": "Knowledge",
+     "text": "Dry-sump system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K5",
+     "type": "Knowledge",
+     "text": "Chip detectors.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K6",
+     "type": "Knowledge",
+     "text": "Lubrication system maintenance, inspection, servicing, and analysis.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.K7",
+     "type": "Knowledge",
+     "text": "Excessive aircraft engine oil consumption.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.R1",
+     "type": "Risk management",
+     "text": "Use or mixing of engine oils.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.R2",
+     "type": "Risk management",
+     "text": "Following other than manufacturer's recommendations regarding the use of engine lubricants.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.R3",
+     "type": "Risk management",
+     "text": "Handling, storage, and disposal of used lubricating oil.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S1",
+     "type": "Skill",
+     "text": "Inspect an oil cooler or oil lines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S2",
+     "type": "Skill",
+     "text": "Determine the correct type of oil for a specific engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S3",
+     "type": "Skill",
+     "text": "Identify turbine engine oil filter bypass indicator.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S4",
+     "type": "Skill",
+     "text": "Determine approved oils for different climatic temperatures.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S5",
+     "type": "Skill",
+     "text": "Locate procedures for obtaining oil samples.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S6",
+     "type": "Skill",
+     "text": "Inspect an oil filter or screen.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S7",
+     "type": "Skill",
+     "text": "Perform oil pressure adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S8",
+     "type": "Skill",
+     "text": "Identify oil system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S9",
+     "type": "Skill",
+     "text": "Replace an oil system component.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S10",
+     "type": "Skill",
+     "text": "Identify oil system flow.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S11",
+     "type": "Skill",
+     "text": "Troubleshoot an engine oil pressure malfunction.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S12",
+     "type": "Skill",
+     "text": "Troubleshoot an engine oil temperature system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S13",
+     "type": "Skill",
+     "text": "Identify types of metal found in an oil filter.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.G.S14",
+     "type": "Skill",
+     "text": "Remove and inspect an engine chip detector.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "H",
+   "title": "Ignition and Starting Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft ignition and starting systems.",
+   "elements": [
+    {
+     "code": "AM.III.H.K1",
+     "type": "Knowledge",
+     "text": "Ignition system theory.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K2",
+     "type": "Knowledge",
+     "text": "Spark plug theory.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K3",
+     "type": "Knowledge",
+     "text": "Shower of sparks and impulse coupling.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K4",
+     "type": "Knowledge",
+     "text": "Three electrical circuits of a magneto system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K5",
+     "type": "Knowledge",
+     "text": "Solid-state ignition systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K6",
+     "type": "Knowledge",
+     "text": "Digital engine control module (e.g., FADEC).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K7",
+     "type": "Knowledge",
+     "text": "Engine starters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K8",
+     "type": "Knowledge",
+     "text": "Magneto system components and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.K9",
+     "type": "Knowledge",
+     "text": "Turbine engine ignition systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.R1",
+     "type": "Risk management",
+     "text": "Advanced and retarded ignition timing (piston engine).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.R2",
+     "type": "Risk management",
+     "text": "Maintenance on engines with capacitor discharge ignition systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.R3",
+     "type": "Risk management",
+     "text": "Working around reciprocating engines with an ungrounded magneto.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S1",
+     "type": "Skill",
+     "text": "Set magneto internal timing.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S2",
+     "type": "Skill",
+     "text": "Time magneto to engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S3",
+     "type": "Skill",
+     "text": "Remove, clean, and install spark plug.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S4",
+     "type": "Skill",
+     "text": "Troubleshoot and repair an ignition system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S5",
+     "type": "Skill",
+     "text": "Inspect an electrical starting system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S6",
+     "type": "Skill",
+     "text": "Inspect magneto breaker points.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S7",
+     "type": "Skill",
+     "text": "Inspect an ignition harness.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S8",
+     "type": "Skill",
+     "text": "Inspect a magneto impulse coupling.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S9",
+     "type": "Skill",
+     "text": "Troubleshoot an electrical starting system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S10",
+     "type": "Skill",
+     "text": "Troubleshoot ignition switch circuit.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S11",
+     "type": "Skill",
+     "text": "Inspect and check gap of spark plugs.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S12",
+     "type": "Skill",
+     "text": "Identify the correct spark plugs used for replacement installation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S13",
+     "type": "Skill",
+     "text": "Troubleshoot a turbine or reciprocating engine ignition system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S14",
+     "type": "Skill",
+     "text": "Identify the correct igniter plug and replace turbine engine igniter plugs.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S15",
+     "type": "Skill",
+     "text": "Troubleshoot turbine engine igniters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S16",
+     "type": "Skill",
+     "text": "Inspect turbine engine ignition system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.H.S17",
+     "type": "Skill",
+     "text": "Inspect igniters.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "I",
+   "title": "Engine Fuel and Fuel Metering Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for engine fuel and fuel metering systems.",
+   "elements": [
+    {
+     "code": "AM.III.I.K1",
+     "type": "Knowledge",
+     "text": "Fuel/air ratio and fuel metering, and carburetor theory and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K2",
+     "type": "Knowledge",
+     "text": "Float carburetor theory, components, operation, and adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K3",
+     "type": "Knowledge",
+     "text": "Pressure carburetor theory, operation, and adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K4",
+     "type": "Knowledge",
+     "text": "Continuous-flow fuel injection theory, components, operation, troubleshooting and adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K5",
+     "type": "Knowledge",
+     "text": "Digital engine control module (e.g., FADEC).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K6",
+     "type": "Knowledge",
+     "text": "Hydromechanical fuel control system design and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K7",
+     "type": "Knowledge",
+     "text": "Fuel nozzles and manifolds design, operation, and maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K8",
+     "type": "Knowledge",
+     "text": "Components, theory, and operation of turbine engine fuel metering system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K9",
+     "type": "Knowledge",
+     "text": "Inspection requirements for an engine fuel system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K10",
+     "type": "Knowledge",
+     "text": "Fuel system operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K11",
+     "type": "Knowledge",
+     "text": "Fuel heaters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K12",
+     "type": "Knowledge",
+     "text": "Fuel lines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K13",
+     "type": "Knowledge",
+     "text": "Fuel pumps.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K14",
+     "type": "Knowledge",
+     "text": "Fuel valves.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K15",
+     "type": "Knowledge",
+     "text": "Fuel filters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.K16",
+     "type": "Knowledge",
+     "text": "Engine fuel drains.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.R1",
+     "type": "Risk management",
+     "text": "Adjusting a turbine engine fuel control.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.R2",
+     "type": "Risk management",
+     "text": "Adjusting reciprocating engine fuel control systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.R3",
+     "type": "Risk management",
+     "text": "Handling of fuel metering system components that may contain fuel.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.R4",
+     "type": "Risk management",
+     "text": "Considerations during fuel system maintenance.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.R5",
+     "type": "Risk management",
+     "text": "Handling of engine fuel control units that may contain fuel.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S1",
+     "type": "Skill",
+     "text": "Inspect, troubleshoot, and repair a continuous-flow fuel injection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S2",
+     "type": "Skill",
+     "text": "Remove, inspect, and install a turbine engine fuel nozzle.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S3",
+     "type": "Skill",
+     "text": "Identify carburetor components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S4",
+     "type": "Skill",
+     "text": "Identify fuel and air flow through a float-type carburetor.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S5",
+     "type": "Skill",
+     "text": "Remove and install a carburetor main metering jet.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S6",
+     "type": "Skill",
+     "text": "Inspect a carburetor fuel inlet screen.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S7",
+     "type": "Skill",
+     "text": "Adjust a continuous-flow fuel injection system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S8",
+     "type": "Skill",
+     "text": "Inspect the needle, seat, and float level on a float-type carburetor.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S9",
+     "type": "Skill",
+     "text": "Remove and install a float-type carburetor. 53",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S10",
+     "type": "Skill",
+     "text": "Adjust carburetor idle speed and mixture.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S11",
+     "type": "Skill",
+     "text": "Locate procedures for a turbine engine revolutions per minute (rpm) overspeed inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S12",
+     "type": "Skill",
+     "text": "Inspect fuel metering cockpit controls for proper adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S13",
+     "type": "Skill",
+     "text": "Locate procedures for adjusting a hydromechanical fuel control unit.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S14",
+     "type": "Skill",
+     "text": "Locate and explain procedures for removing and installing a turbine engine fuel control unit.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S15",
+     "type": "Skill",
+     "text": "Identify components of an engine fuel system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S16",
+     "type": "Skill",
+     "text": "Remove and install an engine-driven fuel pump.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S17",
+     "type": "Skill",
+     "text": "Inspect a remotely-operated fuel valve for proper operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S18",
+     "type": "Skill",
+     "text": "Locate and identify fuel selector placards.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S19",
+     "type": "Skill",
+     "text": "Inspect a main fuel filter assembly for leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S20",
+     "type": "Skill",
+     "text": "Inspect fuel boost pump.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S21",
+     "type": "Skill",
+     "text": "Locate and identify a turbine engine fuel heater.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S22",
+     "type": "Skill",
+     "text": "Inspect fuel pressure warning light function.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S23",
+     "type": "Skill",
+     "text": "Adjust fuel pump fuel pressure.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S24",
+     "type": "Skill",
+     "text": "Inspect engine fuel system fluid lines and components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S25",
+     "type": "Skill",
+     "text": "Troubleshoot abnormal fuel pressure.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S26",
+     "type": "Skill",
+     "text": "Locate the procedures for troubleshooting a turbine engine fuel heater system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S27",
+     "type": "Skill",
+     "text": "Remove, clean, and reinstall an engine fuel filter.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S28",
+     "type": "Skill",
+     "text": "Troubleshoot engine fuel pressure fluctuation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S29",
+     "type": "Skill",
+     "text": "Inspect fuel selector valve.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.I.S30",
+     "type": "Skill",
+     "text": "Determine correct fuel nozzle spray pattern. 54 III. Powerplant",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "J",
+   "title": "Reciprocating Engine Induction and Cooling Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft reciprocating engine induction and cooling systems.",
+   "elements": [
+    {
+     "code": "AM.III.J.K1",
+     "type": "Knowledge",
+     "text": "Reciprocating engine induction and cooling system theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K2",
+     "type": "Knowledge",
+     "text": "Causes and effects of induction system icing.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K3",
+     "type": "Knowledge",
+     "text": "Superchargers and controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K4",
+     "type": "Knowledge",
+     "text": "Turbochargers, intercoolers, and controls.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K5",
+     "type": "Knowledge",
+     "text": "Augmenter cooling system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K6",
+     "type": "Knowledge",
+     "text": "Induction system filtering.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K7",
+     "type": "Knowledge",
+     "text": "Carburetor heaters.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K8",
+     "type": "Knowledge",
+     "text": "Pressure cowling air flow and control.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K9",
+     "type": "Knowledge",
+     "text": "Reciprocating engine baffle and seal installation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.K10",
+     "type": "Knowledge",
+     "text": "Liquid cooling system theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.R1",
+     "type": "Risk management",
+     "text": "Maintenance on turbochargers.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.R2",
+     "type": "Risk management",
+     "text": "Ground operation of aircraft engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.R3",
+     "type": "Risk management",
+     "text": "Maintenance-related FOD.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.R4",
+     "type": "Risk management",
+     "text": "Chemicals used in liquid cooling systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S1",
+     "type": "Skill",
+     "text": "Inspect a carburetor heat system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S2",
+     "type": "Skill",
+     "text": "Inspect an alternate air valve for proper operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S3",
+     "type": "Skill",
+     "text": "Inspect an induction system drain for proper operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S4",
+     "type": "Skill",
+     "text": "Inspect engine exhaust augmenter cooling system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S5",
+     "type": "Skill",
+     "text": "Service an induction air filter.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S6",
+     "type": "Skill",
+     "text": "Inspect a turbocharger for leaks and security.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S7",
+     "type": "Skill",
+     "text": "Inspect and service a turbocharger waste gate.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S8",
+     "type": "Skill",
+     "text": "Inspect an induction system for obstruction.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S9",
+     "type": "Skill",
+     "text": "Inspect an air intake manifold for leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S10",
+     "type": "Skill",
+     "text": "Locate the proper specifications for coolant used in a liquid-cooled engine.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S11",
+     "type": "Skill",
+     "text": "Inspect reciprocating engine cooling ducting (rigid or flexible) or baffle seals.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S12",
+     "type": "Skill",
+     "text": "Identify components of a turbocharger induction system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S13",
+     "type": "Skill",
+     "text": "Identify exhaust augmenter-cooled engine components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S14",
+     "type": "Skill",
+     "text": "Inspect an air inlet duct for security.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S15",
+     "type": "Skill",
+     "text": "Perform an induction and cooling system inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S16",
+     "type": "Skill",
+     "text": "Repair a cylinder baffle.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S17",
+     "type": "Skill",
+     "text": "Inspect cylinder baffling.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S18",
+     "type": "Skill",
+     "text": "Inspect cowl flap system for normal operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.J.S19",
+     "type": "Skill",
+     "text": "Inspect cylinder cooling fins.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "K",
+   "title": "Turbine Engine Air Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft turbine engine air systems.",
+   "elements": [
+    {
+     "code": "AM.III.K.K1",
+     "type": "Knowledge",
+     "text": "Air cooling system theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K2",
+     "type": "Knowledge",
+     "text": "Turbine engine cowling air flow.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K3",
+     "type": "Knowledge",
+     "text": "Turbine engine internal cooling.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K4",
+     "type": "Knowledge",
+     "text": "Turbine engine baffle and seal installation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K5",
+     "type": "Knowledge",
+     "text": "Turbine engine insulation blankets and shrouds.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K6",
+     "type": "Knowledge",
+     "text": "Turbine engine induction system theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K7",
+     "type": "Knowledge",
+     "text": "Turbine engine bleed air system theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.K8",
+     "type": "Knowledge",
+     "text": "Turbine engine anti-ice system",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.R1",
+     "type": "Risk management",
+     "text": "Maintenance on compressor bleed air systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.R2",
+     "type": "Risk management",
+     "text": "Ground operation of aircraft engines following other than manufacturer's instructions.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S1",
+     "type": "Skill",
+     "text": "Perform an induction and cooling system inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S2",
+     "type": "Skill",
+     "text": "Identify location of turbine engine insulation blankets.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S3",
+     "type": "Skill",
+     "text": "Identify turbine engine cooling air flow.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S4",
+     "type": "Skill",
+     "text": "Inspect turbine engine cooling ducting (rigid or flexible) or baffle seals.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S5",
+     "type": "Skill",
+     "text": "Inspect a turbine engine air intake anti-ice system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S6",
+     "type": "Skill",
+     "text": "Identify turbine engine ice and rain protection system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S7",
+     "type": "Skill",
+     "text": "Inspect a particle separator.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.K.S8",
+     "type": "Skill",
+     "text": "Inspect/check a bleed air system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "L",
+   "title": "Engine Exhaust and Reverser Systems",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft engine exhaust and reverser systems.",
+   "elements": [
+    {
+     "code": "AM.III.L.K1",
+     "type": "Knowledge",
+     "text": "Reciprocating engine exhaust system theory, components, operation, and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.K2",
+     "type": "Knowledge",
+     "text": "Turbine engine exhaust system theory, components, operation, and inspection.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.K3",
+     "type": "Knowledge",
+     "text": "Noise suppression theory, components, and operation (e.g., mufflers, hush kits, augmenter tubes).",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.K4",
+     "type": "Knowledge",
+     "text": "Thrust reverser theory, components, and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.R1",
+     "type": "Risk management",
+     "text": "Maintenance and inspection of exhaust system components.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.R2",
+     "type": "Risk management",
+     "text": "Operation of turbine engine reversing systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.R3",
+     "type": "Risk management",
+     "text": "Operation of reciprocating engines with exhaust systems leaks.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.R4",
+     "type": "Risk management",
+     "text": "Exhaust system failures.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.R5",
+     "type": "Risk management",
+     "text": "Ground operation of aircraft engines.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S1",
+     "type": "Skill",
+     "text": "Identify the type of exhaust system on a particular aircraft.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S2",
+     "type": "Skill",
+     "text": "Inspect a turbine engine exhaust system component.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S3",
+     "type": "Skill",
+     "text": "Inspect a reciprocating engine exhaust system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S4",
+     "type": "Skill",
+     "text": "Inspect exhaust system internal baffles or diffusers.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S5",
+     "type": "Skill",
+     "text": "Inspect exhaust heat exchanger.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S6",
+     "type": "Skill",
+     "text": "Locate procedures for testing and troubleshooting a turbine thrust reverser system.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.L.S7",
+     "type": "Skill",
+     "text": "Perform a pressure leak check of a reciprocating engine exhaust system.",
+     "parent": null
+    }
+   ]
+  },
+  {
+   "section": "III",
+   "letter": "M",
+   "title": "Propellers",
+   "objective": "The following knowledge, risk management, and skill elements are required for aircraft propellers.",
+   "elements": [
+    {
+     "code": "AM.III.M.K1",
+     "type": "Knowledge",
+     "text": "Propeller theory and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K2",
+     "type": "Knowledge",
+     "text": "Types of propellers and blade design.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K3",
+     "type": "Knowledge",
+     "text": "Pitch control and adjustment.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K4",
+     "type": "Knowledge",
+     "text": "Constant speed propeller and governor theory and operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K5",
+     "type": "Knowledge",
+     "text": "Turbine engine propeller reverse/beta range operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K6",
+     "type": "Knowledge",
+     "text": "Propeller servicing, maintenance, and inspection requirements.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K7",
+     "type": "Knowledge",
+     "text": "Procedures for removal and installation of a propeller.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K8",
+     "type": "Knowledge",
+     "text": "Propeller TCDS.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K9",
+     "type": "Knowledge",
+     "text": "Propeller synchronization systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.K10",
+     "type": "Knowledge",
+     "text": "Propeller ice control systems.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.R1",
+     "type": "Risk management",
+     "text": "Ground operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.R2",
+     "type": "Risk management",
+     "text": "Propeller maintenance and inspections.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S1",
+     "type": "Skill",
+     "text": "Remove and install a propeller.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S2",
+     "type": "Skill",
+     "text": "Check blade static tracking.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S3",
+     "type": "Skill",
+     "text": "Inspect a propeller for condition and airworthiness.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S4",
+     "type": "Skill",
+     "text": "Measure propeller blade angle.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S5",
+     "type": "Skill",
+     "text": "Perform a minor repair to a metal propeller blade.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S6",
+     "type": "Skill",
+     "text": "Perform propeller lubrication.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S7",
+     "type": "Skill",
+     "text": "Locate and explain the procedures for balancing a fixed-pitch propeller.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S8",
+     "type": "Skill",
+     "text": "Adjust a propeller governor.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S9",
+     "type": "Skill",
+     "text": "Identify propeller range of operation.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S10",
+     "type": "Skill",
+     "text": "Perform a 100-hour inspection of a propeller and determine airworthiness.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S11",
+     "type": "Skill",
+     "text": "Determine what minor propeller alterations are acceptable using the propeller specifications, TCDS, and listings.",
+     "parent": null
+    },
+    {
+     "code": "AM.III.M.S12",
+     "type": "Skill",
+     "text": "Inspect and repair a propeller anti-icing or de-icing system.",
+     "parent": null
+    }
+   ]
+  }
+ ]
+}
